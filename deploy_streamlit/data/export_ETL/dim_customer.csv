@@ -1,0 +1,1001 @@
+customer_key,customer_id,gender,marital_status,education,occupation,home_owner,age,age_group,income,children,cars,commute_distance
+1,11000,Male,Married,Bachelors,Professional,Yes,40,Adults (35-64),90,2,0,1-2 Miles
+2,11047,Female,Married,High School,Skilled Manual,No,56,Adults (35-64),30,3,2,1-2 Miles
+3,11061,Male,Married,Partial College,Skilled Manual,Yes,52,Adults (35-64),70,2,2,5-10 Miles
+4,11090,Male,Single,Partial College,Professional,Yes,48,Adults (35-64),90,2,1,2-5 Miles
+5,11116,Male,Married,Partial College,Skilled Manual,Yes,43,Adults (35-64),70,5,2,5-10 Miles
+6,11139,Female,Single,Partial College,Clerical,No,67,Seniors (64+),30,2,2,5-10 Miles
+7,11143,Male,Married,High School,Skilled Manual,Yes,29,Young Adults (25-34),40,0,2,5-10 Miles
+8,11147,Male,Married,Graduate Degree,Management,Yes,67,Seniors (64+),60,2,1,0-1 Miles
+9,11149,Male,Married,Bachelors,Management,Yes,65,Seniors (64+),40,2,2,0-1 Miles
+10,11165,Female,Married,Partial College,Skilled Manual,No,33,Young Adults (25-34),60,0,1,1-2 Miles
+11,11199,Female,Married,Bachelors,Management,Yes,59,Adults (35-64),70,4,1,More than 10 Miles
+12,11200,Male,Married,Bachelors,Management,Yes,58,Adults (35-64),70,4,1,1-2 Miles
+13,11219,Male,Married,High School,Professional,Yes,55,Adults (35-64),60,2,2,More than 10 Miles
+14,11225,Female,Married,Partial College,Professional,Yes,55,Adults (35-64),60,2,1,More than 10 Miles
+15,11233,Male,Married,Partial College,Professional,Yes,53,Adults (35-64),70,4,2,More than 10 Miles
+16,11249,Female,Married,Partial College,Professional,Yes,51,Adults (35-64),130,3,3,0-1 Miles
+17,11255,Male,Married,Graduate Degree,Management,Yes,73,Seniors (64+),70,4,2,5-10 Miles
+18,11259,Female,Married,Partial College,Professional,Yes,41,Adults (35-64),100,4,4,2-5 Miles
+19,11262,Female,Married,Bachelors,Management,Yes,42,Adults (35-64),80,4,0,0-1 Miles
+20,11269,Male,Married,Graduate Degree,Management,Yes,41,Adults (35-64),130,2,2,0-1 Miles
+21,11270,Male,Married,Graduate Degree,Management,Yes,42,Adults (35-64),130,2,3,0-1 Miles
+22,11275,Female,Married,Graduate Degree,Management,Yes,72,Seniors (64+),80,4,2,0-1 Miles
+23,11287,Male,Married,Partial College,Professional,No,45,Adults (35-64),70,5,3,5-10 Miles
+24,11292,Male,Single,Partial College,Professional,No,44,Adults (35-64),150,1,3,0-1 Miles
+25,11303,Female,Single,High School,Professional,No,45,Adults (35-64),90,4,3,1-2 Miles
+26,11340,Female,Married,Graduate Degree,Clerical,Yes,70,Seniors (64+),10,1,0,0-1 Miles
+27,11378,Female,Single,High School,Manual,No,46,Adults (35-64),10,1,1,2-5 Miles
+28,11381,Female,Married,Partial College,Manual,Yes,47,Adults (35-64),20,2,1,2-5 Miles
+29,11383,Female,Married,Graduate Degree,Clerical,Yes,46,Adults (35-64),30,3,0,0-1 Miles
+30,11386,Female,Married,Bachelors,Clerical,Yes,45,Adults (35-64),30,3,0,0-1 Miles
+31,11415,Male,Single,Partial College,Professional,No,62,Adults (35-64),90,5,2,More than 10 Miles
+32,11434,Male,Married,Partial College,Professional,Yes,55,Adults (35-64),170,5,0,0-1 Miles
+33,11451,Male,Single,Bachelors,Professional,No,31,Young Adults (25-34),70,0,4,More than 10 Miles
+34,11453,Male,Single,Bachelors,Professional,No,33,Young Adults (25-34),80,0,3,More than 10 Miles
+35,11489,Female,Single,Partial High School,Manual,No,35,Adults (35-64),20,0,2,1-2 Miles
+36,11538,Female,Single,Graduate Degree,Skilled Manual,No,47,Adults (35-64),60,4,0,0-1 Miles
+37,11540,Male,Single,Graduate Degree,Skilled Manual,Yes,47,Adults (35-64),60,4,0,1-2 Miles
+38,11555,Female,Married,Bachelors,Clerical,Yes,80,Seniors (64+),40,1,0,0-1 Miles
+39,11576,Male,Married,Bachelors,Skilled Manual,Yes,41,Adults (35-64),30,1,2,0-1 Miles
+40,11585,Female,Married,Bachelors,Skilled Manual,Yes,41,Adults (35-64),40,1,0,0-1 Miles
+41,11619,Female,Single,Graduate Degree,Skilled Manual,Yes,33,Young Adults (25-34),50,0,0,1-2 Miles
+42,11622,Male,Married,Graduate Degree,Skilled Manual,Yes,32,Young Adults (25-34),50,0,0,0-1 Miles
+43,11641,Male,Married,Bachelors,Skilled Manual,Yes,36,Adults (35-64),50,1,0,0-1 Miles
+44,11644,Male,Single,Bachelors,Skilled Manual,Yes,36,Adults (35-64),40,2,0,2-5 Miles
+45,11663,Male,Married,Graduate Degree,Professional,Yes,36,Adults (35-64),70,4,0,0-1 Miles
+46,11669,Female,Single,Bachelors,Skilled Manual,Yes,38,Adults (35-64),70,2,1,2-5 Miles
+47,11699,Male,Single,Bachelors,Skilled Manual,No,30,Young Adults (25-34),60,0,2,0-1 Miles
+48,11734,Male,Married,Partial College,Skilled Manual,No,47,Adults (35-64),60,1,1,0-1 Miles
+49,11738,Male,Married,Bachelors,Professional,Yes,46,Adults (35-64),60,4,0,2-5 Miles
+50,11745,Female,Married,Bachelors,Professional,Yes,47,Adults (35-64),60,1,1,0-1 Miles
+51,11783,Female,Married,Graduate Degree,Skilled Manual,Yes,34,Young Adults (25-34),60,1,0,0-1 Miles
+52,11788,Female,Single,Graduate Degree,Professional,Yes,34,Young Adults (25-34),70,1,0,2-5 Miles
+53,11801,Male,Married,Graduate Degree,Professional,Yes,36,Adults (35-64),60,1,0,2-5 Miles
+54,11807,Male,Married,Graduate Degree,Professional,Yes,34,Young Adults (25-34),70,3,0,2-5 Miles
+55,11809,Male,Married,Bachelors,Skilled Manual,Yes,38,Adults (35-64),60,2,0,0-1 Miles
+56,11817,Female,Single,Graduate Degree,Professional,Yes,35,Adults (35-64),70,4,0,2-5 Miles
+57,11823,Female,Married,Graduate Degree,Professional,Yes,39,Adults (35-64),70,0,0,2-5 Miles
+58,11886,Female,Married,Bachelors,Professional,Yes,48,Adults (35-64),60,3,1,0-1 Miles
+59,11890,Female,Married,Graduate Degree,Professional,Yes,47,Adults (35-64),70,5,1,0-1 Miles
+60,11896,Male,Married,Graduate Degree,Management,Yes,36,Adults (35-64),100,1,0,2-5 Miles
+61,11897,Male,Single,Bachelors,Professional,No,37,Adults (35-64),60,2,1,0-1 Miles
+62,11935,Female,Single,Partial College,Skilled Manual,Yes,28,Young Adults (25-34),30,0,1,5-10 Miles
+63,11941,Male,Single,Partial College,Skilled Manual,Yes,29,Young Adults (25-34),60,0,0,5-10 Miles
+64,12029,Male,Married,Partial High School,Clerical,No,28,Young Adults (25-34),30,0,2,0-1 Miles
+65,12033,Female,Single,High School,Skilled Manual,No,27,Young Adults (25-34),40,0,2,0-1 Miles
+66,12056,Male,Married,Graduate Degree,Management,Yes,64,Adults (35-64),120,2,3,5-10 Miles
+67,12100,Male,Single,Bachelors,Management,Yes,57,Adults (35-64),60,2,0,More than 10 Miles
+68,12121,Male,Single,High School,Professional,Yes,53,Adults (35-64),60,3,2,More than 10 Miles
+69,12133,Female,Married,Partial College,Professional,Yes,50,Adults (35-64),130,3,3,5-10 Miles
+70,12153,Female,Single,Partial College,Professional,Yes,49,Adults (35-64),70,3,1,5-10 Miles
+71,12192,Female,Single,Partial High School,Skilled Manual,No,51,Adults (35-64),60,2,2,1-2 Miles
+72,12195,Female,Single,Graduate Degree,Management,Yes,52,Adults (35-64),70,3,2,1-2 Miles
+73,12205,Female,Single,Bachelors,Management,No,67,Seniors (64+),130,2,4,0-1 Miles
+74,12207,Male,Single,Bachelors,Management,Yes,66,Seniors (64+),80,4,0,5-10 Miles
+75,12212,Female,Married,Graduate Degree,Manual,Yes,37,Adults (35-64),10,0,0,0-1 Miles
+76,12231,Female,Single,Partial College,Manual,Yes,51,Adults (35-64),10,2,0,0-1 Miles
+77,12234,Male,Married,Partial College,Manual,Yes,52,Adults (35-64),10,2,1,2-5 Miles
+78,12236,Female,Married,Partial College,Manual,Yes,65,Seniors (64+),20,1,0,0-1 Miles
+79,12253,Female,Single,Partial College,Manual,Yes,29,Young Adults (25-34),20,0,0,0-1 Miles
+80,12273,Male,Married,Bachelors,Clerical,Yes,47,Adults (35-64),30,1,0,0-1 Miles
+81,12274,Male,Single,High School,Manual,Yes,35,Adults (35-64),10,2,0,0-1 Miles
+82,12284,Female,Married,Bachelors,Clerical,No,36,Adults (35-64),30,0,0,0-1 Miles
+83,12291,Male,Single,Partial College,Professional,No,62,Adults (35-64),90,5,2,2-5 Miles
+84,12332,Male,Married,High School,Management,Yes,58,Adults (35-64),90,4,3,5-10 Miles
+85,12344,Female,Single,Bachelors,Professional,No,31,Young Adults (25-34),80,0,3,More than 10 Miles
+86,12389,Male,Single,High School,Manual,No,34,Young Adults (25-34),30,0,1,2-5 Miles
+87,12452,Male,Married,Graduate Degree,Skilled Manual,Yes,47,Adults (35-64),60,4,0,1-2 Miles
+88,12472,Male,Married,Bachelors,Clerical,Yes,39,Adults (35-64),30,1,1,2-5 Miles
+89,12496,Female,Married,Bachelors,Skilled Manual,Yes,42,Adults (35-64),40,1,0,0-1 Miles
+90,12497,Female,Married,Bachelors,Skilled Manual,Yes,42,Adults (35-64),40,1,0,0-1 Miles
+91,12503,Female,Single,Partial College,Clerical,Yes,27,Young Adults (25-34),30,3,2,0-1 Miles
+92,12507,Male,Married,Partial College,Clerical,Yes,43,Adults (35-64),30,1,1,0-1 Miles
+93,12510,Male,Married,Bachelors,Skilled Manual,Yes,43,Adults (35-64),40,1,1,0-1 Miles
+94,12558,Female,Married,Bachelors,Clerical,Yes,65,Seniors (64+),20,1,0,0-1 Miles
+95,12568,Female,Married,Bachelors,Clerical,Yes,64,Adults (35-64),30,1,0,0-1 Miles
+96,12581,Female,Single,Partial College,Manual,No,28,Young Adults (25-34),10,0,1,0-1 Miles
+97,12585,Male,Married,High School,Manual,Yes,27,Young Adults (25-34),10,1,0,2-5 Miles
+98,12590,Male,Single,Bachelors,Clerical,Yes,63,Adults (35-64),30,1,0,0-1 Miles
+99,12591,Female,Married,Graduate Degree,Clerical,Yes,45,Adults (35-64),30,4,0,0-1 Miles
+100,12610,Female,Married,Bachelors,Clerical,Yes,47,Adults (35-64),30,1,0,0-1 Miles
+101,12629,Male,Single,Partial College,Manual,No,37,Adults (35-64),20,1,0,0-1 Miles
+102,12663,Female,Married,Partial High School,Skilled Manual,Yes,59,Adults (35-64),90,5,2,More than 10 Miles
+103,12664,Female,Married,Partial College,Professional,Yes,59,Adults (35-64),130,5,4,0-1 Miles
+104,12666,Male,Single,Bachelors,Professional,No,31,Young Adults (25-34),60,0,4,2-5 Miles
+105,12678,Female,Single,High School,Management,Yes,31,Young Adults (25-34),130,4,4,0-1 Miles
+106,12697,Female,Single,Bachelors,Professional,No,36,Adults (35-64),90,0,4,More than 10 Miles
+107,12705,Male,Married,Bachelors,Management,Yes,37,Adults (35-64),150,0,4,0-1 Miles
+108,12716,Male,Single,Partial College,Clerical,Yes,32,Young Adults (25-34),30,0,1,2-5 Miles
+109,12718,Female,Single,Partial College,Clerical,Yes,31,Young Adults (25-34),30,0,1,2-5 Miles
+110,12728,Male,Single,Partial College,Clerical,No,27,Young Adults (25-34),30,0,1,1-2 Miles
+111,12731,Male,Single,High School,Manual,No,32,Young Adults (25-34),30,0,1,1-2 Miles
+112,12744,Female,Single,Partial College,Clerical,Yes,33,Young Adults (25-34),40,2,0,0-1 Miles
+113,12768,Male,Married,High School,Clerical,Yes,52,Adults (35-64),30,1,1,2-5 Miles
+114,12774,Female,Married,Partial College,Clerical,Yes,51,Adults (35-64),40,1,1,1-2 Miles
+115,12808,Male,Married,Bachelors,Clerical,Yes,38,Adults (35-64),40,0,0,0-1 Miles
+116,12821,Male,Married,Bachelors,Clerical,Yes,39,Adults (35-64),40,0,0,0-1 Miles
+117,12833,Female,Single,High School,Manual,Yes,42,Adults (35-64),20,3,1,0-1 Miles
+118,12871,Female,Single,Partial College,Clerical,No,29,Young Adults (25-34),30,0,1,2-5 Miles
+119,12882,Male,Married,Graduate Degree,Skilled Manual,Yes,33,Young Adults (25-34),50,1,0,0-1 Miles
+120,12922,Female,Single,Bachelors,Skilled Manual,Yes,40,Adults (35-64),60,3,0,2-5 Miles
+121,12957,Female,Single,Bachelors,Professional,No,44,Adults (35-64),70,1,1,0-1 Miles
+122,12964,Male,Married,Partial College,Skilled Manual,Yes,44,Adults (35-64),70,1,1,0-1 Miles
+123,12993,Male,Married,Bachelors,Professional,Yes,37,Adults (35-64),60,2,1,2-5 Miles
+124,13066,Male,Single,High School,Skilled Manual,No,31,Young Adults (25-34),30,0,2,1-2 Miles
+125,13073,Female,Married,Partial College,Professional,Yes,30,Young Adults (25-34),60,0,2,5-10 Miles
+126,13082,Male,Single,Graduate Degree,Management,Yes,48,Adults (35-64),130,0,0,2-5 Miles
+127,13089,Female,Married,Bachelors,Management,Yes,46,Adults (35-64),120,1,2,0-1 Miles
+128,13122,Female,Married,Bachelors,Professional,Yes,41,Adults (35-64),80,0,1,1-2 Miles
+129,13133,Male,Single,Bachelors,Professional,Yes,47,Adults (35-64),100,5,1,5-10 Miles
+130,13136,Female,Married,Partial College,Clerical,No,69,Seniors (64+),30,2,2,5-10 Miles
+131,13151,Male,Single,High School,Skilled Manual,Yes,27,Young Adults (25-34),40,0,2,5-10 Miles
+132,13154,Male,Married,High School,Skilled Manual,No,27,Young Adults (25-34),40,0,2,0-1 Miles
+133,13176,Male,Single,Graduate Degree,Management,No,38,Adults (35-64),130,0,2,0-1 Miles
+134,13216,Female,Married,Bachelors,Management,Yes,59,Adults (35-64),60,5,3,More than 10 Miles
+135,13233,Male,Married,Partial College,Professional,Yes,57,Adults (35-64),60,2,1,More than 10 Miles
+136,13283,Male,Married,Partial College,Professional,No,49,Adults (35-64),80,3,2,0-1 Miles
+137,13287,Male,Single,Bachelors,Management,Yes,42,Adults (35-64),110,4,4,5-10 Miles
+138,13296,Male,Married,Bachelors,Management,Yes,45,Adults (35-64),110,1,3,5-10 Miles
+139,13313,Female,Married,High School,Professional,No,45,Adults (35-64),120,1,4,2-5 Miles
+140,13314,Male,Married,High School,Professional,Yes,46,Adults (35-64),120,1,4,5-10 Miles
+141,13337,Female,Married,Bachelors,Management,Yes,64,Adults (35-64),80,5,2,5-10 Miles
+142,13343,Female,Married,Bachelors,Management,Yes,63,Adults (35-64),90,5,2,1-2 Miles
+143,13351,Female,Single,Bachelors,Management,Yes,62,Adults (35-64),70,4,2,1-2 Miles
+144,13353,Female,Single,Graduate Degree,Management,Yes,61,Adults (35-64),60,4,2,More than 10 Miles
+145,13382,Male,Married,Partial College,Professional,Yes,57,Adults (35-64),70,5,2,1-2 Miles
+146,13388,Male,Single,Partial College,Professional,Yes,56,Adults (35-64),60,2,1,More than 10 Miles
+147,13390,Female,Married,Partial College,Professional,No,56,Adults (35-64),70,4,1,1-2 Miles
+148,13415,Male,Single,Graduate Degree,Management,Yes,73,Seniors (64+),100,1,3,2-5 Miles
+149,13453,Female,Married,Bachelors,Management,Yes,45,Adults (35-64),130,3,3,0-1 Miles
+150,13466,Male,Married,Partial College,Professional,Yes,46,Adults (35-64),80,5,3,1-2 Miles
+151,13507,Female,Married,Partial College,Manual,Yes,50,Adults (35-64),10,2,0,1-2 Miles
+152,13572,Male,Single,High School,Manual,Yes,37,Adults (35-64),10,3,0,0-1 Miles
+153,13585,Female,Married,Partial College,Professional,No,53,Adults (35-64),80,4,1,2-5 Miles
+154,13586,Male,Married,Partial College,Professional,Yes,53,Adults (35-64),80,4,2,More than 10 Miles
+155,13620,Male,Single,Bachelors,Professional,No,30,Young Adults (25-34),70,0,3,More than 10 Miles
+156,13662,Male,Single,Partial High School,Manual,Yes,31,Young Adults (25-34),20,0,2,1-2 Miles
+157,13673,Female,Single,Partial High School,Manual,No,25,Young Adults (25-34),20,0,2,0-1 Miles
+158,13683,Female,Single,High School,Manual,No,32,Young Adults (25-34),30,0,1,2-5 Miles
+159,13687,Male,Married,Bachelors,Skilled Manual,Yes,33,Young Adults (25-34),40,1,1,0-1 Miles
+160,13690,Female,Single,Partial High School,Manual,No,34,Young Adults (25-34),20,0,2,1-2 Miles
+161,13714,Female,Married,High School,Manual,No,53,Adults (35-64),20,2,2,1-2 Miles
+162,13749,Male,Married,Graduate Degree,Skilled Manual,Yes,47,Adults (35-64),80,4,0,1-2 Miles
+163,13754,Female,Single,Graduate Degree,Skilled Manual,Yes,48,Adults (35-64),80,4,0,1-2 Miles
+164,13760,Male,Married,Graduate Degree,Skilled Manual,No,47,Adults (35-64),60,4,0,0-1 Miles
+165,13813,Female,Married,Partial College,Clerical,No,42,Adults (35-64),30,3,0,0-1 Miles
+166,13826,Female,Single,Partial College,Clerical,No,28,Young Adults (25-34),30,0,1,0-1 Miles
+167,13873,Male,Married,Graduate Degree,Professional,Yes,35,Adults (35-64),70,3,0,0-1 Miles
+168,13886,Female,Married,Graduate Degree,Professional,Yes,35,Adults (35-64),70,4,0,2-5 Miles
+169,13907,Female,Single,Bachelors,Skilled Manual,Yes,41,Adults (35-64),80,3,1,0-1 Miles
+170,13911,Female,Single,Bachelors,Skilled Manual,Yes,41,Adults (35-64),80,3,2,2-5 Miles
+171,13920,Female,Single,Bachelors,Skilled Manual,Yes,42,Adults (35-64),50,4,2,0-1 Miles
+172,13934,Male,Married,High School,Skilled Manual,Yes,46,Adults (35-64),40,4,2,2-5 Miles
+173,13942,Male,Married,Partial College,Skilled Manual,Yes,46,Adults (35-64),60,1,1,0-1 Miles
+174,13961,Female,Married,Graduate Degree,Management,Yes,40,Adults (35-64),80,5,3,0-1 Miles
+175,13981,Female,Married,High School,Skilled Manual,No,62,Adults (35-64),10,5,3,1-2 Miles
+176,14032,Male,Married,High School,Skilled Manual,No,50,Adults (35-64),70,2,2,1-2 Miles
+177,14058,Male,Single,Bachelors,Professional,No,41,Adults (35-64),70,0,1,5-10 Miles
+178,14063,Female,Single,Bachelors,Professional,No,42,Adults (35-64),70,0,1,0-1 Miles
+179,14077,Male,Single,High School,Skilled Manual,Yes,30,Young Adults (25-34),30,0,2,5-10 Miles
+180,14090,Female,Married,Partial High School,Clerical,No,28,Young Adults (25-34),30,0,2,0-1 Miles
+181,14092,Male,Single,Partial High School,Clerical,Yes,28,Young Adults (25-34),30,0,2,5-10 Miles
+182,14135,Male,Married,Partial College,Manual,Yes,35,Adults (35-64),20,1,0,1-2 Miles
+183,14154,Male,Married,Bachelors,Clerical,Yes,35,Adults (35-64),30,0,0,0-1 Miles
+184,14164,Female,Single,Graduate Degree,Skilled Manual,Yes,36,Adults (35-64),50,0,0,0-1 Miles
+185,14177,Male,Married,Partial College,Professional,No,60,Adults (35-64),80,5,2,2-5 Miles
+186,14189,Female,Married,High School,Professional,No,54,Adults (35-64),90,4,2,2-5 Miles
+187,14191,Male,Married,Partial College,Professional,No,55,Adults (35-64),160,4,2,More than 10 Miles
+188,14192,Male,Married,High School,Management,Yes,56,Adults (35-64),90,4,3,5-10 Miles
+189,14193,Female,Single,Partial College,Management,Yes,56,Adults (35-64),100,3,4,More than 10 Miles
+190,14233,Male,Single,High School,Management,Yes,35,Adults (35-64),100,0,3,More than 10 Miles
+191,14238,Male,Married,Partial High School,Professional,Yes,36,Adults (35-64),120,0,4,More than 10 Miles
+192,14271,Male,Married,High School,Skilled Manual,Yes,32,Young Adults (25-34),30,0,2,5-10 Miles
+193,14278,Female,Married,Graduate Degree,Management,Yes,48,Adults (35-64),130,0,1,More than 10 Miles
+194,14284,Male,Single,Partial College,Professional,No,32,Young Adults (25-34),60,0,2,1-2 Miles
+195,14312,Female,Married,Partial College,Skilled Manual,Yes,45,Adults (35-64),60,1,1,5-10 Miles
+196,14332,Female,Single,High School,Skilled Manual,No,26,Young Adults (25-34),30,0,2,5-10 Miles
+197,14347,Female,Single,Bachelors,Management,Yes,65,Seniors (64+),40,2,2,5-10 Miles
+198,14389,Male,Married,Bachelors,Management,Yes,59,Adults (35-64),60,2,0,2-5 Miles
+199,14417,Male,Single,High School,Professional,Yes,54,Adults (35-64),60,3,2,More than 10 Miles
+200,14432,Male,Single,Graduate Degree,Management,Yes,73,Seniors (64+),90,4,1,5-10 Miles
+201,14443,Male,Married,Graduate Degree,Management,Yes,40,Adults (35-64),130,1,4,0-1 Miles
+202,14469,Female,Married,Partial College,Professional,Yes,45,Adults (35-64),100,3,4,1-2 Miles
+203,14493,Female,Single,Graduate Degree,Management,No,53,Adults (35-64),70,3,2,1-2 Miles
+204,14495,Male,Married,Partial College,Professional,No,54,Adults (35-64),40,3,2,5-10 Miles
+205,14507,Male,Married,Graduate Degree,Management,Yes,65,Seniors (64+),100,2,3,1-2 Miles
+206,14514,Female,Single,Partial College,Skilled Manual,Yes,26,Young Adults (25-34),30,0,1,5-10 Miles
+207,14517,Female,Married,High School,Skilled Manual,No,62,Adults (35-64),20,3,2,1-2 Miles
+208,14544,Male,Single,Partial College,Manual,Yes,49,Adults (35-64),10,1,0,0-1 Miles
+209,14545,Female,Married,Partial College,Manual,Yes,49,Adults (35-64),10,2,0,1-2 Miles
+210,14547,Male,Married,Partial College,Manual,Yes,51,Adults (35-64),10,2,0,1-2 Miles
+211,14554,Male,Married,Bachelors,Clerical,Yes,66,Seniors (64+),20,1,0,0-1 Miles
+212,14569,Male,Married,Graduate Degree,Professional,Yes,35,Adults (35-64),60,1,0,0-1 Miles
+213,14572,Female,Married,Graduate Degree,Professional,Yes,35,Adults (35-64),70,3,0,2-5 Miles
+214,14592,Female,Married,Graduate Degree,Professional,Yes,40,Adults (35-64),60,0,0,0-1 Miles
+215,14602,Female,Married,Graduate Degree,Professional,Yes,36,Adults (35-64),80,3,0,0-1 Miles
+216,14608,Male,Married,Bachelors,Skilled Manual,Yes,42,Adults (35-64),50,4,3,More than 10 Miles
+217,14633,Male,Married,Partial College,Skilled Manual,Yes,44,Adults (35-64),60,1,1,2-5 Miles
+218,14657,Male,Married,Partial College,Skilled Manual,No,47,Adults (35-64),80,1,1,0-1 Miles
+219,14662,Male,Married,Bachelors,Professional,Yes,48,Adults (35-64),60,1,1,0-1 Miles
+220,14669,Female,Married,Graduate Degree,Management,Yes,36,Adults (35-64),80,4,1,0-1 Miles
+221,14682,Female,Single,Bachelors,Professional,No,38,Adults (35-64),70,0,1,5-10 Miles
+222,14696,Male,Single,Partial High School,Manual,No,34,Young Adults (25-34),10,0,2,0-1 Miles
+223,14754,Male,Married,Partial College,Clerical,Yes,48,Adults (35-64),40,1,1,1-2 Miles
+224,14777,Female,Married,Bachelors,Clerical,Yes,38,Adults (35-64),40,0,0,0-1 Miles
+225,14785,Male,Single,Bachelors,Clerical,No,39,Adults (35-64),30,1,1,1-2 Miles
+226,14791,Female,Married,Bachelors,Clerical,Yes,39,Adults (35-64),40,0,0,0-1 Miles
+227,14798,Female,Single,Partial High School,Manual,Yes,41,Adults (35-64),10,4,2,0-1 Miles
+228,14804,Female,Single,Partial High School,Manual,Yes,43,Adults (35-64),10,3,2,0-1 Miles
+229,14805,Female,Single,Partial High School,Manual,Yes,43,Adults (35-64),10,3,2,0-1 Miles
+230,14813,Female,Single,High School,Manual,Yes,43,Adults (35-64),20,4,1,0-1 Miles
+231,14832,Male,Married,Bachelors,Skilled Manual,Yes,42,Adults (35-64),40,1,0,0-1 Miles
+232,14865,Male,Single,Partial College,Clerical,Yes,36,Adults (35-64),40,2,2,1-2 Miles
+233,14872,Male,Married,Graduate Degree,Skilled Manual,Yes,32,Young Adults (25-34),30,0,0,0-1 Miles
+234,14883,Female,Married,Bachelors,Skilled Manual,Yes,53,Adults (35-64),30,1,1,5-10 Miles
+235,14887,Female,Married,High School,Clerical,Yes,52,Adults (35-64),30,1,1,5-10 Miles
+236,14900,Female,Married,Partial College,Clerical,Yes,49,Adults (35-64),40,1,1,1-2 Miles
+237,14913,Female,Married,Partial College,Clerical,Yes,48,Adults (35-64),40,1,1,1-2 Miles
+238,14914,Female,Married,Partial College,Clerical,Yes,49,Adults (35-64),40,1,1,1-2 Miles
+239,14926,Male,Married,Bachelors,Clerical,Yes,38,Adults (35-64),30,1,0,0-1 Miles
+240,14927,Female,Married,Bachelors,Clerical,Yes,37,Adults (35-64),30,1,0,0-1 Miles
+241,14939,Male,Single,Bachelors,Clerical,Yes,39,Adults (35-64),40,0,0,0-1 Miles
+242,15019,Female,Single,High School,Skilled Manual,Yes,55,Adults (35-64),30,3,2,5-10 Miles
+243,15030,Male,Married,Bachelors,Clerical,Yes,26,Young Adults (25-34),20,0,0,0-1 Miles
+244,15194,Male,Single,Bachelors,Management,No,39,Adults (35-64),120,2,3,0-1 Miles
+245,15214,Female,Single,Graduate Degree,Management,No,39,Adults (35-64),100,0,1,1-2 Miles
+246,15255,Male,Married,High School,Skilled Manual,Yes,28,Young Adults (25-34),40,0,2,5-10 Miles
+247,15265,Male,Single,Bachelors,Management,Yes,66,Seniors (64+),40,2,2,5-10 Miles
+248,15272,Male,Single,High School,Skilled Manual,No,30,Young Adults (25-34),40,0,2,1-2 Miles
+249,15275,Male,Married,Partial College,Skilled Manual,Yes,29,Young Adults (25-34),40,0,1,5-10 Miles
+250,15287,Female,Single,Graduate Degree,Skilled Manual,Yes,33,Young Adults (25-34),50,1,0,1-2 Miles
+251,15292,Female,Single,Graduate Degree,Skilled Manual,Yes,35,Adults (35-64),60,1,0,1-2 Miles
+252,15302,Female,Single,Graduate Degree,Professional,Yes,34,Young Adults (25-34),70,1,0,2-5 Miles
+253,15313,Male,Married,Bachelors,Management,Yes,59,Adults (35-64),60,4,2,2-5 Miles
+254,15319,Female,Married,Bachelors,Management,No,59,Adults (35-64),70,4,1,1-2 Miles
+255,15372,Male,Married,Partial College,Professional,No,50,Adults (35-64),80,3,2,2-5 Miles
+256,15382,Female,Married,Bachelors,Management,Yes,44,Adults (35-64),110,1,2,1-2 Miles
+257,15412,Male,Married,Graduate Degree,Management,Yes,69,Seniors (64+),130,2,3,2-5 Miles
+258,15450,Male,Married,Graduate Degree,Clerical,Yes,70,Seniors (64+),10,1,0,0-1 Miles
+259,15465,Female,Married,Partial College,Manual,No,25,Young Adults (25-34),10,0,1,0-1 Miles
+260,15468,Female,Married,Bachelors,Skilled Manual,Yes,35,Adults (35-64),50,1,1,0-1 Miles
+261,15501,Male,Married,Graduate Degree,Professional,Yes,36,Adults (35-64),70,4,0,2-5 Miles
+262,15529,Male,Married,Bachelors,Professional,Yes,43,Adults (35-64),60,4,2,2-5 Miles
+263,15532,Male,Single,Bachelors,Professional,Yes,43,Adults (35-64),60,4,2,2-5 Miles
+264,15555,Female,Married,Partial College,Skilled Manual,Yes,45,Adults (35-64),60,1,1,2-5 Miles
+265,15559,Male,Married,Bachelors,Professional,Yes,47,Adults (35-64),60,5,1,2-5 Miles
+266,15580,Male,Married,Bachelors,Professional,Yes,38,Adults (35-64),60,2,1,2-5 Miles
+267,15608,Female,Single,Partial College,Clerical,No,33,Young Adults (25-34),30,0,1,2-5 Miles
+268,15612,Male,Single,High School,Manual,No,28,Young Adults (25-34),30,0,1,1-2 Miles
+269,15628,Female,Married,Bachelors,Skilled Manual,Yes,89,Seniors (64+),40,1,1,0-1 Miles
+270,15629,Female,Single,Partial High School,Manual,Yes,34,Young Adults (25-34),10,0,2,1-2 Miles
+271,15657,Male,Married,Graduate Degree,Clerical,Yes,46,Adults (35-64),30,3,0,0-1 Miles
+272,15665,Female,Married,Bachelors,Clerical,Yes,47,Adults (35-64),30,0,0,0-1 Miles
+273,15682,Female,Single,Bachelors,Management,Yes,62,Adults (35-64),80,5,2,More than 10 Miles
+274,15740,Male,Married,Bachelors,Management,Yes,64,Adults (35-64),80,5,2,1-2 Miles
+275,15749,Female,Single,Bachelors,Management,Yes,61,Adults (35-64),70,4,2,More than 10 Miles
+276,15752,Male,Married,High School,Skilled Manual,No,50,Adults (35-64),80,2,2,1-2 Miles
+277,15758,Male,Married,Graduate Degree,Management,Yes,48,Adults (35-64),130,0,0,5-10 Miles
+278,15799,Female,Married,Bachelors,Professional,Yes,47,Adults (35-64),90,1,1,2-5 Miles
+279,15814,Female,Single,High School,Skilled Manual,Yes,30,Young Adults (25-34),40,0,1,5-10 Miles
+280,15822,Male,Married,Bachelors,Management,Yes,67,Seniors (64+),40,2,2,0-1 Miles
+281,15839,Male,Single,Partial College,Skilled Manual,Yes,32,Young Adults (25-34),30,0,1,5-10 Miles
+282,15862,Female,Single,Graduate Degree,Skilled Manual,Yes,33,Young Adults (25-34),50,0,0,1-2 Miles
+283,15879,Male,Married,Bachelors,Management,Yes,61,Adults (35-64),70,5,2,2-5 Miles
+284,15895,Female,Single,Bachelors,Management,Yes,58,Adults (35-64),60,2,0,More than 10 Miles
+285,15922,Male,Married,High School,Professional,Yes,48,Adults (35-64),150,2,4,0-1 Miles
+286,15926,Female,Single,High School,Professional,Yes,50,Adults (35-64),120,3,4,5-10 Miles
+287,15940,Male,Married,Partial College,Professional,Yes,40,Adults (35-64),100,4,4,0-1 Miles
+288,15982,Male,Married,Partial College,Professional,Yes,46,Adults (35-64),110,5,4,2-5 Miles
+289,16007,Female,Married,Bachelors,Management,Yes,66,Seniors (64+),90,5,2,1-2 Miles
+290,16009,Male,Single,Graduate Degree,Management,No,66,Seniors (64+),170,1,4,0-1 Miles
+291,16020,Male,Married,High School,Skilled Manual,Yes,28,Young Adults (25-34),40,0,2,5-10 Miles
+292,16043,Male,Single,Bachelors,Manual,Yes,48,Adults (35-64),10,1,0,0-1 Miles
+293,16112,Male,Single,Bachelors,Professional,Yes,43,Adults (35-64),70,4,2,2-5 Miles
+294,16122,Male,Married,High School,Skilled Manual,Yes,44,Adults (35-64),40,4,2,0-1 Miles
+295,16144,Male,Married,Graduate Degree,Professional,Yes,46,Adults (35-64),70,1,1,0-1 Miles
+296,16145,Female,Single,Graduate Degree,Professional,Yes,46,Adults (35-64),70,5,3,More than 10 Miles
+297,16151,Female,Married,Bachelors,Professional,Yes,48,Adults (35-64),60,1,1,2-5 Miles
+298,16154,Female,Married,Bachelors,Professional,Yes,47,Adults (35-64),70,5,2,2-5 Miles
+299,16163,Male,Single,Bachelors,Professional,Yes,38,Adults (35-64),60,2,1,2-5 Miles
+300,16179,Female,Single,Bachelors,Professional,Yes,38,Adults (35-64),80,5,4,1-2 Miles
+301,16185,Male,Single,Bachelors,Professional,Yes,41,Adults (35-64),60,4,3,More than 10 Miles
+302,16188,Female,Single,Partial High School,Manual,No,26,Young Adults (25-34),20,0,2,1-2 Miles
+303,16200,Female,Single,Partial High School,Manual,No,35,Adults (35-64),10,0,2,0-1 Miles
+304,16209,Female,Single,Graduate Degree,Skilled Manual,Yes,36,Adults (35-64),50,0,0,1-2 Miles
+305,16217,Female,Single,Graduate Degree,Skilled Manual,Yes,39,Adults (35-64),60,0,0,0-1 Miles
+306,16245,Female,Single,Graduate Degree,Skilled Manual,Yes,47,Adults (35-64),80,4,0,1-2 Miles
+307,16247,Female,Single,Graduate Degree,Skilled Manual,No,47,Adults (35-64),60,4,0,1-2 Miles
+308,16259,Female,Single,Partial High School,Manual,Yes,40,Adults (35-64),10,4,2,0-1 Miles
+309,16337,Male,Married,Partial College,Skilled Manual,No,29,Young Adults (25-34),60,0,2,1-2 Miles
+310,16377,Female,Single,Graduate Degree,Skilled Manual,No,47,Adults (35-64),80,4,0,0-1 Miles
+311,16390,Male,Single,Bachelors,Clerical,No,38,Adults (35-64),30,1,0,0-1 Miles
+312,16406,Male,Married,Bachelors,Clerical,No,38,Adults (35-64),40,0,0,0-1 Miles
+313,16410,Female,Single,Partial High School,Manual,Yes,41,Adults (35-64),10,4,2,0-1 Miles
+314,16438,Female,Married,Partial High School,Manual,No,30,Young Adults (25-34),10,0,2,0-1 Miles
+315,16466,Female,Single,Partial High School,Manual,No,32,Young Adults (25-34),20,0,2,0-1 Miles
+316,16468,Male,Single,Partial College,Clerical,Yes,30,Young Adults (25-34),30,0,1,2-5 Miles
+317,16487,Female,Single,High School,Skilled Manual,Yes,55,Adults (35-64),30,3,2,5-10 Miles
+318,16489,Male,Married,High School,Skilled Manual,Yes,55,Adults (35-64),30,3,2,5-10 Miles
+319,16514,Male,Single,Partial College,Manual,Yes,26,Young Adults (25-34),10,0,1,1-2 Miles
+320,16549,Female,Single,Bachelors,Clerical,Yes,47,Adults (35-64),30,3,0,0-1 Miles
+321,16559,Female,Single,High School,Manual,Yes,36,Adults (35-64),10,2,0,0-1 Miles
+322,16614,Female,Married,Bachelors,Professional,Yes,32,Young Adults (25-34),80,0,3,More than 10 Miles
+323,16651,Female,Married,Bachelors,Management,Yes,62,Adults (35-64),120,2,3,5-10 Miles
+324,16675,Female,Single,Graduate Degree,Management,No,47,Adults (35-64),160,0,3,0-1 Miles
+325,16713,Male,Married,Bachelors,Management,Yes,52,Adults (35-64),40,2,1,0-1 Miles
+326,16725,Male,Married,High School,Skilled Manual,Yes,26,Young Adults (25-34),30,0,2,5-10 Miles
+327,16751,Male,Married,Partial College,Skilled Manual,Yes,32,Young Adults (25-34),60,0,1,5-10 Miles
+328,16753,Female,Single,Partial College,Skilled Manual,Yes,34,Young Adults (25-34),70,0,2,5-10 Miles
+329,16773,Male,Married,Graduate Degree,Skilled Manual,Yes,33,Young Adults (25-34),60,1,0,0-1 Miles
+330,16791,Male,Single,Bachelors,Management,Yes,59,Adults (35-64),60,5,3,More than 10 Miles
+331,16795,Female,Married,Bachelors,Management,Yes,59,Adults (35-64),70,4,1,1-2 Miles
+332,16813,Male,Married,Partial College,Professional,Yes,55,Adults (35-64),60,2,2,More than 10 Miles
+333,16867,Female,Single,Bachelors,Management,No,45,Adults (35-64),130,1,3,0-1 Miles
+334,16871,Female,Married,High School,Professional,Yes,51,Adults (35-64),90,2,1,More than 10 Miles
+335,16890,Male,Married,Partial High School,Skilled Manual,Yes,52,Adults (35-64),60,3,2,5-10 Miles
+336,16895,Female,Married,Partial College,Professional,No,54,Adults (35-64),40,3,2,1-2 Miles
+337,16917,Male,Married,Bachelors,Management,Yes,38,Adults (35-64),120,1,4,0-1 Miles
+338,17000,Female,Single,Bachelors,Skilled Manual,Yes,43,Adults (35-64),70,4,2,2-5 Miles
+339,17012,Female,Married,Graduate Degree,Professional,Yes,42,Adults (35-64),60,3,0,2-5 Miles
+340,17025,Male,Single,Partial College,Skilled Manual,No,39,Adults (35-64),50,0,1,2-5 Miles
+341,17048,Female,Single,Graduate Degree,Management,Yes,36,Adults (35-64),90,1,0,0-1 Miles
+342,17185,Female,Married,Partial College,Professional,No,48,Adults (35-64),170,4,3,5-10 Miles
+343,17191,Male,Single,Partial College,Professional,No,51,Adults (35-64),130,3,3,0-1 Miles
+344,17197,Female,Single,Partial College,Professional,Yes,62,Adults (35-64),90,5,2,More than 10 Miles
+345,17203,Female,Married,Partial College,Professional,Yes,61,Adults (35-64),130,4,4,5-10 Miles
+346,17230,Male,Married,Bachelors,Professional,Yes,30,Young Adults (25-34),80,0,3,More than 10 Miles
+347,17238,Male,Single,Bachelors,Professional,Yes,32,Young Adults (25-34),80,0,3,More than 10 Miles
+348,17260,Male,Married,Partial College,Professional,Yes,41,Adults (35-64),90,5,3,0-1 Miles
+349,17269,Male,Single,Bachelors,Professional,No,47,Adults (35-64),60,3,0,0-1 Miles
+350,17310,Male,Married,Partial College,Skilled Manual,Yes,45,Adults (35-64),60,1,1,0-1 Miles
+351,17319,Female,Single,Bachelors,Professional,No,42,Adults (35-64),70,0,1,5-10 Miles
+352,17324,Female,Married,Bachelors,Professional,Yes,46,Adults (35-64),100,4,1,More than 10 Miles
+353,17337,Male,Single,High School,Skilled Manual,Yes,31,Young Adults (25-34),40,0,1,5-10 Miles
+354,17352,Male,Married,Graduate Degree,Management,Yes,64,Adults (35-64),50,2,1,5-10 Miles
+355,17369,Male,Single,Partial College,Skilled Manual,Yes,27,Young Adults (25-34),30,0,1,5-10 Miles
+356,17436,Male,Married,High School,Professional,No,51,Adults (35-64),60,2,2,1-2 Miles
+357,17450,Male,Married,Partial College,Professional,Yes,45,Adults (35-64),80,5,3,5-10 Miles
+358,17458,Male,Single,High School,Professional,Yes,52,Adults (35-64),70,3,0,5-10 Miles
+359,17462,Male,Married,Graduate Degree,Management,Yes,53,Adults (35-64),70,3,2,5-10 Miles
+360,17471,Female,Single,Graduate Degree,Management,Yes,67,Seniors (64+),80,4,2,5-10 Miles
+361,17482,Female,Single,Partial High School,Clerical,Yes,29,Young Adults (25-34),40,0,2,5-10 Miles
+362,17504,Female,Single,Partial College,Skilled Manual,Yes,52,Adults (35-64),80,2,2,5-10 Miles
+363,17519,Female,Married,Partial College,Professional,Yes,32,Young Adults (25-34),60,0,2,5-10 Miles
+364,17522,Male,Married,Bachelors,Management,Yes,47,Adults (35-64),120,4,1,2-5 Miles
+365,17531,Male,Married,High School,Professional,No,50,Adults (35-64),60,2,2,5-10 Miles
+366,17533,Male,Married,Partial College,Professional,No,73,Seniors (64+),40,3,2,5-10 Miles
+367,17541,Female,Married,High School,Skilled Manual,Yes,43,Adults (35-64),40,4,2,2-5 Miles
+368,17546,Female,Married,Partial College,Skilled Manual,Yes,44,Adults (35-64),70,1,1,0-1 Miles
+369,17650,Female,Single,Partial College,Clerical,Yes,35,Adults (35-64),40,2,2,1-2 Miles
+370,17654,Female,Single,Partial College,Clerical,Yes,30,Young Adults (25-34),40,3,1,1-2 Miles
+371,17657,Male,Married,Partial College,Clerical,No,30,Young Adults (25-34),40,4,0,0-1 Miles
+372,17668,Male,Single,High School,Skilled Manual,Yes,50,Adults (35-64),30,2,2,1-2 Miles
+373,17699,Male,Married,Graduate Degree,Skilled Manual,No,55,Adults (35-64),60,1,0,0-1 Miles
+374,17702,Male,Married,Graduate Degree,Manual,Yes,37,Adults (35-64),10,1,0,0-1 Miles
+375,17703,Female,Married,Graduate Degree,Manual,Yes,40,Adults (35-64),10,1,0,0-1 Miles
+376,17754,Female,Single,Bachelors,Clerical,Yes,46,Adults (35-64),30,3,0,0-1 Miles
+377,17793,Female,Married,Bachelors,Clerical,Yes,38,Adults (35-64),40,0,0,0-1 Miles
+378,17841,Male,Single,Partial College,Clerical,No,29,Young Adults (25-34),30,0,1,0-1 Miles
+379,17843,Female,Single,Partial High School,Manual,No,32,Young Adults (25-34),10,0,2,0-1 Miles
+380,17845,Female,Single,Partial High School,Manual,No,32,Young Adults (25-34),20,0,2,1-2 Miles
+381,17848,Male,Single,Partial College,Clerical,No,31,Young Adults (25-34),30,0,1,2-5 Miles
+382,17858,Male,Married,High School,Skilled Manual,Yes,44,Adults (35-64),40,4,2,2-5 Miles
+383,17864,Female,Married,Partial College,Skilled Manual,Yes,46,Adults (35-64),60,1,1,2-5 Miles
+384,17882,Male,Married,Graduate Degree,Clerical,Yes,44,Adults (35-64),20,1,0,0-1 Miles
+385,17891,Female,Married,Partial College,Manual,Yes,50,Adults (35-64),10,2,1,0-1 Miles
+386,17894,Female,Married,Bachelors,Clerical,Yes,50,Adults (35-64),20,1,0,0-1 Miles
+387,17907,Female,Married,Partial College,Manual,Yes,27,Young Adults (25-34),10,0,1,2-5 Miles
+388,17926,Female,Single,Bachelors,Clerical,No,28,Young Adults (25-34),40,0,0,0-1 Miles
+389,17960,Female,Married,Graduate Degree,Clerical,Yes,35,Adults (35-64),40,0,0,0-1 Miles
+390,17964,Male,Married,Graduate Degree,Clerical,Yes,37,Adults (35-64),40,0,0,0-1 Miles
+391,17978,Male,Married,Graduate Degree,Clerical,Yes,37,Adults (35-64),40,0,0,0-1 Miles
+392,17994,Male,Single,High School,Manual,Yes,42,Adults (35-64),20,2,2,0-1 Miles
+393,18012,Female,Married,Bachelors,Skilled Manual,Yes,41,Adults (35-64),40,1,0,0-1 Miles
+394,18018,Male,Single,Partial College,Clerical,Yes,43,Adults (35-64),30,3,0,0-1 Miles
+395,18050,Female,Married,Partial College,Skilled Manual,Yes,45,Adults (35-64),60,1,1,0-1 Miles
+396,18052,Female,Married,Partial College,Skilled Manual,Yes,45,Adults (35-64),60,1,1,0-1 Miles
+397,18058,Female,Single,High School,Skilled Manual,Yes,78,Seniors (64+),20,3,2,2-5 Miles
+398,18066,Male,Single,Bachelors,Management,Yes,60,Adults (35-64),70,5,3,More than 10 Miles
+399,18069,Male,Married,Bachelors,Management,Yes,60,Adults (35-64),70,5,4,More than 10 Miles
+400,18105,Female,Married,Partial College,Professional,Yes,55,Adults (35-64),60,2,1,More than 10 Miles
+401,18140,Male,Married,Partial College,Professional,No,51,Adults (35-64),130,3,3,5-10 Miles
+402,18144,Female,Married,Bachelors,Management,Yes,61,Adults (35-64),80,5,2,2-5 Miles
+403,18145,Male,Married,Bachelors,Management,No,62,Adults (35-64),80,5,2,2-5 Miles
+404,18151,Male,Single,Partial College,Professional,No,59,Adults (35-64),80,5,2,More than 10 Miles
+405,18153,Female,Married,Bachelors,Management,Yes,59,Adults (35-64),100,2,4,More than 10 Miles
+406,18160,Male,Married,High School,Professional,Yes,51,Adults (35-64),130,3,4,5-10 Miles
+407,18172,Male,Married,High School,Professional,Yes,55,Adults (35-64),130,4,3,0-1 Miles
+408,18253,Female,Married,Graduate Degree,Management,Yes,40,Adults (35-64),80,5,3,0-1 Miles
+409,18267,Male,Married,Bachelors,Professional,Yes,43,Adults (35-64),60,3,2,5-10 Miles
+410,18283,Female,Single,Bachelors,Professional,No,40,Adults (35-64),100,0,1,5-10 Miles
+411,18294,Female,Married,Bachelors,Professional,Yes,46,Adults (35-64),90,1,1,5-10 Miles
+412,18299,Male,Married,Partial College,Skilled Manual,Yes,44,Adults (35-64),70,5,2,5-10 Miles
+413,18322,Male,Single,Partial High School,Clerical,No,26,Young Adults (25-34),30,0,2,0-1 Miles
+414,18329,Male,Single,Partial High School,Clerical,No,27,Young Adults (25-34),30,0,2,5-10 Miles
+415,18347,Female,Single,Partial College,Skilled Manual,No,31,Young Adults (25-34),30,0,1,1-2 Miles
+416,18363,Male,Married,High School,Skilled Manual,Yes,28,Young Adults (25-34),40,0,2,5-10 Miles
+417,18390,Male,Married,Partial College,Professional,Yes,44,Adults (35-64),80,5,2,0-1 Miles
+418,18391,Female,Single,Partial College,Professional,Yes,44,Adults (35-64),80,5,2,5-10 Miles
+419,18411,Male,Married,High School,Professional,No,51,Adults (35-64),60,2,2,5-10 Miles
+420,18423,Male,Single,Partial High School,Skilled Manual,No,52,Adults (35-64),80,2,2,1-2 Miles
+421,18435,Female,Single,Graduate Degree,Management,Yes,67,Seniors (64+),70,5,2,More than 10 Miles
+422,18484,Male,Single,High School,Skilled Manual,No,50,Adults (35-64),80,2,2,1-2 Miles
+423,18491,Female,Single,High School,Professional,Yes,49,Adults (35-64),70,2,2,5-10 Miles
+424,18494,Male,Married,Bachelors,Management,Yes,48,Adults (35-64),110,5,4,2-5 Miles
+425,18504,Male,Married,Partial High School,Skilled Manual,No,49,Adults (35-64),70,2,2,1-2 Miles
+426,18517,Male,Married,Bachelors,Management,Yes,41,Adults (35-64),100,3,4,0-1 Miles
+427,18545,Male,Married,High School,Professional,No,61,Adults (35-64),40,4,2,More than 10 Miles
+428,18560,Female,Married,Graduate Degree,Professional,Yes,34,Young Adults (25-34),70,2,0,2-5 Miles
+429,18572,Female,Married,Graduate Degree,Professional,Yes,39,Adults (35-64),60,0,0,0-1 Miles
+430,18577,Female,Married,Graduate Degree,Professional,Yes,40,Adults (35-64),60,0,0,0-1 Miles
+431,18580,Female,Married,Graduate Degree,Professional,Yes,40,Adults (35-64),60,2,0,2-5 Miles
+432,18594,Female,Single,Bachelors,Skilled Manual,Yes,40,Adults (35-64),80,3,3,More than 10 Miles
+433,18607,Female,Single,Bachelors,Skilled Manual,Yes,42,Adults (35-64),60,4,2,2-5 Miles
+434,18613,Male,Single,Bachelors,Professional,No,37,Adults (35-64),70,0,1,2-5 Miles
+435,18626,Male,Single,Partial College,Clerical,Yes,33,Young Adults (25-34),40,2,0,1-2 Miles
+436,18649,Male,Single,High School,Clerical,Yes,51,Adults (35-64),30,1,2,1-2 Miles
+437,18674,Female,Single,Graduate Degree,Skilled Manual,No,48,Adults (35-64),80,4,0,0-1 Miles
+438,18711,Female,Single,Bachelors,Professional,Yes,39,Adults (35-64),70,5,4,More than 10 Miles
+439,18740,Male,Married,Bachelors,Professional,No,47,Adults (35-64),80,5,1,0-1 Miles
+440,18752,Female,Single,High School,Skilled Manual,Yes,31,Young Adults (25-34),40,0,1,5-10 Miles
+441,18783,Male,Single,Bachelors,Management,No,38,Adults (35-64),80,0,1,0-1 Miles
+442,18847,Female,Married,Graduate Degree,Management,Yes,70,Seniors (64+),60,2,2,5-10 Miles
+443,18858,Male,Single,Partial High School,Skilled Manual,Yes,52,Adults (35-64),60,2,2,5-10 Miles
+444,18891,Female,Married,Partial College,Skilled Manual,Yes,28,Young Adults (25-34),40,0,2,5-10 Miles
+445,18910,Male,Single,Partial College,Skilled Manual,Yes,30,Young Adults (25-34),30,0,2,5-10 Miles
+446,18935,Female,Married,Graduate Degree,Management,Yes,40,Adults (35-64),130,0,3,1-2 Miles
+447,18949,Male,Single,Graduate Degree,Management,Yes,74,Seniors (64+),70,0,2,5-10 Miles
+448,18952,Female,Married,Bachelors,Management,Yes,40,Adults (35-64),100,4,4,0-1 Miles
+449,18976,Male,Single,High School,Professional,Yes,62,Adults (35-64),40,4,2,More than 10 Miles
+450,19002,Female,Married,Partial College,Professional,Yes,57,Adults (35-64),60,2,1,2-5 Miles
+451,19012,Male,Married,Bachelors,Management,Yes,56,Adults (35-64),80,3,1,1-2 Miles
+452,19057,Female,Married,Bachelors,Management,No,52,Adults (35-64),120,3,2,More than 10 Miles
+453,19066,Male,Married,Partial College,Professional,No,54,Adults (35-64),130,4,3,More than 10 Miles
+454,19117,Female,Single,Graduate Degree,Professional,Yes,36,Adults (35-64),60,1,0,2-5 Miles
+455,19133,Male,Single,Bachelors,Skilled Manual,Yes,38,Adults (35-64),50,2,1,2-5 Miles
+456,19143,Female,Single,Bachelors,Skilled Manual,Yes,41,Adults (35-64),80,3,2,2-5 Miles
+457,19147,Male,Married,Bachelors,Professional,No,42,Adults (35-64),40,0,1,0-1 Miles
+458,19163,Female,Married,Bachelors,Professional,Yes,43,Adults (35-64),70,4,2,0-1 Miles
+459,19164,Female,Single,Bachelors,Professional,No,38,Adults (35-64),70,0,1,2-5 Miles
+460,19174,Female,Single,High School,Manual,No,32,Young Adults (25-34),30,0,1,2-5 Miles
+461,19183,Male,Single,Partial High School,Manual,Yes,35,Adults (35-64),10,0,2,1-2 Miles
+462,19193,Male,Single,Partial College,Clerical,Yes,35,Adults (35-64),40,2,0,1-2 Miles
+463,19217,Male,Married,High School,Skilled Manual,Yes,49,Adults (35-64),30,2,2,1-2 Miles
+464,19223,Female,Married,High School,Skilled Manual,Yes,48,Adults (35-64),30,2,2,1-2 Miles
+465,19228,Female,Married,Partial College,Clerical,Yes,48,Adults (35-64),40,2,1,0-1 Miles
+466,19235,Female,Married,Graduate Degree,Skilled Manual,Yes,34,Young Adults (25-34),50,0,0,0-1 Miles
+467,19255,Male,Single,Partial College,Manual,Yes,51,Adults (35-64),10,2,1,0-1 Miles
+468,19273,Female,Married,Partial College,Manual,Yes,63,Adults (35-64),20,2,0,0-1 Miles
+469,19280,Male,Married,Partial College,Manual,Yes,40,Adults (35-64),120,2,1,0-1 Miles
+470,19291,Female,Single,High School,Manual,Yes,35,Adults (35-64),10,2,0,0-1 Miles
+471,19299,Female,Married,Graduate Degree,Skilled Manual,Yes,36,Adults (35-64),50,0,0,0-1 Miles
+472,19305,Female,Single,High School,Manual,Yes,38,Adults (35-64),10,2,1,0-1 Miles
+473,19331,Male,Single,High School,Manual,Yes,40,Adults (35-64),20,2,1,0-1 Miles
+474,19364,Male,Married,Bachelors,Skilled Manual,Yes,43,Adults (35-64),40,1,0,0-1 Miles
+475,19389,Male,Single,Partial College,Clerical,No,28,Young Adults (25-34),30,0,1,2-5 Miles
+476,19399,Male,Single,Bachelors,Professional,No,45,Adults (35-64),40,0,1,2-5 Miles
+477,19413,Male,Single,Bachelors,Professional,No,47,Adults (35-64),60,3,1,0-1 Miles
+478,19441,Male,Married,Graduate Degree,Clerical,Yes,25,Young Adults (25-34),40,0,0,0-1 Miles
+479,19442,Male,Single,Graduate Degree,Skilled Manual,Yes,37,Adults (35-64),50,0,0,0-1 Miles
+480,19445,Female,Married,High School,Manual,No,38,Adults (35-64),10,2,1,0-1 Miles
+481,19461,Female,Single,Partial High School,Manual,Yes,40,Adults (35-64),10,4,2,0-1 Miles
+482,19475,Female,Married,Bachelors,Professional,No,40,Adults (35-64),40,0,0,0-1 Miles
+483,19477,Male,Married,Bachelors,Professional,Yes,40,Adults (35-64),40,0,0,0-1 Miles
+484,19482,Male,Married,Partial College,Clerical,Yes,44,Adults (35-64),30,1,1,0-1 Miles
+485,19487,Male,Married,Partial College,Clerical,No,42,Adults (35-64),30,2,2,0-1 Miles
+486,19491,Male,Single,Partial College,Clerical,Yes,42,Adults (35-64),30,2,2,0-1 Miles
+487,19508,Male,Married,Partial High School,Manual,No,30,Young Adults (25-34),10,0,2,0-1 Miles
+488,19543,Male,Married,Graduate Degree,Professional,No,47,Adults (35-64),70,5,3,More than 10 Miles
+489,19562,Female,Single,Bachelors,Professional,Yes,37,Adults (35-64),60,2,1,2-5 Miles
+490,19608,Male,Married,Bachelors,Professional,Yes,40,Adults (35-64),80,5,4,1-2 Miles
+491,19618,Male,Married,Partial College,Skilled Manual,Yes,44,Adults (35-64),70,5,2,0-1 Miles
+492,19626,Male,Married,Partial College,Skilled Manual,Yes,45,Adults (35-64),70,5,3,5-10 Miles
+493,19634,Male,Married,High School,Skilled Manual,Yes,31,Young Adults (25-34),40,0,1,5-10 Miles
+494,19650,Female,Married,Partial College,Clerical,No,67,Seniors (64+),30,2,2,0-1 Miles
+495,19660,Male,Married,Bachelors,Management,Yes,43,Adults (35-64),80,4,0,0-1 Miles
+496,19661,Male,Single,Bachelors,Management,Yes,38,Adults (35-64),90,4,1,1-2 Miles
+497,19664,Male,Single,Bachelors,Management,No,38,Adults (35-64),100,3,3,1-2 Miles
+498,19675,Male,Married,High School,Skilled Manual,Yes,60,Adults (35-64),20,4,2,5-10 Miles
+499,19731,Male,Married,Graduate Degree,Management,Yes,68,Seniors (64+),80,4,2,5-10 Miles
+500,19741,Female,Single,Graduate Degree,Management,Yes,65,Seniors (64+),80,4,2,5-10 Miles
+501,19747,Male,Married,Bachelors,Management,Yes,63,Adults (35-64),50,4,2,More than 10 Miles
+502,19748,Male,Married,High School,Skilled Manual,No,60,Adults (35-64),20,4,2,1-2 Miles
+503,19758,Male,Single,Partial College,Skilled Manual,No,29,Young Adults (25-34),60,0,2,1-2 Miles
+504,19784,Female,Married,High School,Skilled Manual,Yes,50,Adults (35-64),80,2,2,5-10 Miles
+505,19812,Female,Single,Partial College,Professional,Yes,49,Adults (35-64),70,2,0,5-10 Miles
+506,19856,Female,Married,Bachelors,Management,Yes,60,Adults (35-64),60,4,2,2-5 Miles
+507,19884,Male,Married,High School,Professional,Yes,55,Adults (35-64),60,2,2,2-5 Miles
+508,19889,Female,Single,Partial High School,Skilled Manual,No,54,Adults (35-64),70,2,2,2-5 Miles
+509,19914,Male,Married,Bachelors,Management,Yes,62,Adults (35-64),80,5,2,2-5 Miles
+510,20000,Male,Married,Graduate Degree,Professional,Yes,35,Adults (35-64),60,1,0,0-1 Miles
+511,20053,Male,Single,Partial College,Clerical,Yes,34,Young Adults (25-34),40,2,0,0-1 Miles
+512,20060,Female,Single,High School,Manual,No,34,Young Adults (25-34),30,0,1,2-5 Miles
+513,20076,Female,Single,High School,Manual,Yes,53,Adults (35-64),10,2,2,1-2 Miles
+514,20084,Male,Married,High School,Manual,No,53,Adults (35-64),20,2,2,0-1 Miles
+515,20147,Female,Married,Bachelors,Clerical,Yes,65,Seniors (64+),30,1,0,0-1 Miles
+516,20171,Female,Married,Partial College,Manual,Yes,46,Adults (35-64),20,2,1,0-1 Miles
+517,20196,Male,Married,Partial College,Skilled Manual,Yes,45,Adults (35-64),60,1,1,2-5 Miles
+518,20228,Male,Married,Graduate Degree,Management,Yes,40,Adults (35-64),100,0,0,2-5 Miles
+519,20236,Male,Single,Bachelors,Professional,No,43,Adults (35-64),60,3,2,0-1 Miles
+520,20277,Female,Married,Partial College,Clerical,No,69,Seniors (64+),30,2,2,0-1 Miles
+521,20296,Female,Single,Partial College,Skilled Manual,No,33,Young Adults (25-34),60,0,1,1-2 Miles
+522,20310,Male,Single,Partial College,Skilled Manual,Yes,27,Young Adults (25-34),60,0,1,5-10 Miles
+523,20339,Female,Married,Bachelors,Management,Yes,44,Adults (35-64),130,1,4,2-5 Miles
+524,20343,Female,Married,Partial College,Professional,Yes,45,Adults (35-64),90,4,1,1-2 Miles
+525,20361,Male,Married,Graduate Degree,Management,Yes,69,Seniors (64+),50,2,2,5-10 Miles
+526,20370,Male,Married,Partial High School,Skilled Manual,Yes,52,Adults (35-64),70,3,2,5-10 Miles
+527,20376,Female,Single,Graduate Degree,Management,Yes,52,Adults (35-64),70,3,2,5-10 Miles
+528,20380,Female,Married,Graduate Degree,Management,Yes,69,Seniors (64+),60,3,2,More than 10 Miles
+529,20401,Female,Married,Bachelors,Management,Yes,64,Adults (35-64),50,4,2,1-2 Miles
+530,20414,Female,Married,Partial College,Skilled Manual,Yes,29,Young Adults (25-34),60,0,2,5-10 Miles
+531,20417,Male,Married,Partial College,Clerical,No,56,Adults (35-64),30,3,2,5-10 Miles
+532,20421,Female,Single,Partial High School,Clerical,Yes,26,Young Adults (25-34),40,0,2,5-10 Miles
+533,20430,Male,Married,Partial College,Skilled Manual,Yes,52,Adults (35-64),70,2,2,5-10 Miles
+534,20504,Female,Married,High School,Professional,No,60,Adults (35-64),40,5,2,2-5 Miles
+535,20505,Female,Married,High School,Professional,No,61,Adults (35-64),40,5,2,More than 10 Miles
+536,20514,Female,Married,Partial College,Professional,Yes,59,Adults (35-64),70,2,1,2-5 Miles
+537,20518,Female,Married,Partial College,Professional,Yes,58,Adults (35-64),70,2,1,More than 10 Miles
+538,20528,Male,Married,Partial High School,Skilled Manual,Yes,55,Adults (35-64),40,2,2,2-5 Miles
+539,20535,Female,Married,Partial College,Professional,Yes,56,Adults (35-64),70,4,1,More than 10 Miles
+540,20567,Male,Married,Partial College,Professional,No,61,Adults (35-64),130,4,4,5-10 Miles
+541,20598,Male,Married,Partial High School,Professional,Yes,59,Adults (35-64),100,3,0,More than 10 Miles
+542,20606,Female,Married,Bachelors,Professional,Yes,32,Young Adults (25-34),70,0,4,More than 10 Miles
+543,20619,Male,Single,Bachelors,Professional,No,35,Adults (35-64),80,0,4,More than 10 Miles
+544,20625,Male,Married,High School,Management,Yes,35,Adults (35-64),100,0,3,More than 10 Miles
+545,20657,Male,Single,Bachelors,Skilled Manual,Yes,37,Adults (35-64),50,2,0,2-5 Miles
+546,20659,Male,Married,Graduate Degree,Professional,Yes,35,Adults (35-64),70,3,0,0-1 Miles
+547,20678,Female,Single,Bachelors,Skilled Manual,Yes,40,Adults (35-64),60,3,1,2-5 Miles
+548,20698,Male,Married,Bachelors,Skilled Manual,Yes,42,Adults (35-64),60,4,3,5-10 Miles
+549,20711,Female,Married,Bachelors,Skilled Manual,Yes,32,Young Adults (25-34),40,1,0,1-2 Miles
+550,20729,Female,Married,Partial College,Clerical,No,34,Young Adults (25-34),40,2,1,0-1 Miles
+551,20754,Male,Married,High School,Skilled Manual,Yes,51,Adults (35-64),30,2,2,1-2 Miles
+552,20758,Male,Married,High School,Skilled Manual,Yes,50,Adults (35-64),30,2,2,1-2 Miles
+553,20797,Female,Married,Bachelors,Manual,Yes,48,Adults (35-64),10,1,0,0-1 Miles
+554,20828,Female,Married,Graduate Degree,Clerical,Yes,45,Adults (35-64),30,4,0,0-1 Miles
+555,20839,Female,Single,Graduate Degree,Clerical,Yes,47,Adults (35-64),30,3,0,0-1 Miles
+556,20851,Male,Single,Partial College,Manual,No,36,Adults (35-64),20,0,1,2-5 Miles
+557,20870,Female,Single,High School,Manual,Yes,38,Adults (35-64),10,2,1,0-1 Miles
+558,20877,Male,Single,Bachelors,Clerical,Yes,37,Adults (35-64),30,1,0,1-2 Miles
+559,20897,Female,Married,Bachelors,Skilled Manual,Yes,40,Adults (35-64),30,1,2,0-1 Miles
+560,20919,Female,Single,Partial College,Clerical,Yes,42,Adults (35-64),30,2,2,0-1 Miles
+561,20923,Female,Married,Bachelors,Skilled Manual,Yes,42,Adults (35-64),40,1,0,0-1 Miles
+562,20927,Female,Single,High School,Manual,Yes,27,Young Adults (25-34),20,5,2,0-1 Miles
+563,20942,Female,Single,High School,Manual,No,31,Young Adults (25-34),20,0,1,5-10 Miles
+564,20946,Female,Single,Partial College,Clerical,No,30,Young Adults (25-34),30,0,1,2-5 Miles
+565,20962,Female,Married,Graduate Degree,Clerical,Yes,45,Adults (35-64),20,1,0,0-1 Miles
+566,20970,Male,Single,Partial College,Manual,Yes,52,Adults (35-64),10,2,1,0-1 Miles
+567,20974,Male,Married,Bachelors,Clerical,Yes,66,Seniors (64+),10,2,1,0-1 Miles
+568,20977,Male,Married,Bachelors,Clerical,Yes,64,Adults (35-64),20,1,0,0-1 Miles
+569,20994,Female,Married,Bachelors,Clerical,No,26,Young Adults (25-34),20,0,0,0-1 Miles
+570,21006,Female,Single,Partial College,Manual,No,46,Adults (35-64),30,1,0,0-1 Miles
+571,21039,Female,Single,Graduate Degree,Skilled Manual,No,37,Adults (35-64),50,0,0,0-1 Miles
+572,21094,Female,Single,Partial College,Clerical,Yes,42,Adults (35-64),30,2,2,0-1 Miles
+573,21108,Female,Married,Bachelors,Skilled Manual,Yes,43,Adults (35-64),40,1,1,0-1 Miles
+574,21184,Male,Single,Bachelors,Professional,No,38,Adults (35-64),70,0,1,5-10 Miles
+575,21207,Male,Married,Partial College,Skilled Manual,Yes,46,Adults (35-64),60,1,1,5-10 Miles
+576,21213,Male,Single,Bachelors,Professional,No,41,Adults (35-64),70,0,1,5-10 Miles
+577,21260,Female,Single,High School,Skilled Manual,Yes,30,Young Adults (25-34),40,0,2,5-10 Miles
+578,21266,Female,Single,Bachelors,Management,Yes,34,Young Adults (25-34),80,0,1,1-2 Miles
+579,21306,Male,Single,High School,Professional,Yes,51,Adults (35-64),60,2,2,5-10 Miles
+580,21365,Female,Married,Partial High School,Clerical,Yes,58,Adults (35-64),10,2,2,5-10 Miles
+581,21375,Male,Single,Partial High School,Clerical,Yes,57,Adults (35-64),20,2,2,5-10 Miles
+582,21417,Female,Single,Partial College,Professional,No,32,Young Adults (25-34),60,0,2,1-2 Miles
+583,21441,Male,Married,Bachelors,Management,Yes,64,Adults (35-64),50,4,2,More than 10 Miles
+584,21451,Female,Married,High School,Professional,Yes,61,Adults (35-64),40,4,2,More than 10 Miles
+585,21471,Male,Married,Partial College,Professional,Yes,59,Adults (35-64),70,2,1,More than 10 Miles
+586,21554,Female,Single,Bachelors,Professional,No,33,Young Adults (25-34),80,0,3,More than 10 Miles
+587,21557,Female,Single,Partial College,Management,Yes,32,Young Adults (25-34),110,0,3,More than 10 Miles
+588,21560,Male,Married,Partial High School,Professional,Yes,32,Young Adults (25-34),120,0,4,More than 10 Miles
+589,21561,Male,Single,Bachelors,Professional,No,34,Young Adults (25-34),90,0,3,More than 10 Miles
+590,21564,Female,Single,Bachelors,Professional,Yes,35,Adults (35-64),80,0,4,More than 10 Miles
+591,21568,Female,Married,High School,Management,Yes,34,Young Adults (25-34),100,0,4,More than 10 Miles
+592,21583,Female,Married,Bachelors,Skilled Manual,Yes,34,Young Adults (25-34),50,1,0,0-1 Miles
+593,21587,Female,Married,Graduate Degree,Skilled Manual,Yes,34,Young Adults (25-34),60,1,0,2-5 Miles
+594,21599,Female,Married,Graduate Degree,Professional,Yes,36,Adults (35-64),60,1,0,2-5 Miles
+595,21613,Male,Single,Bachelors,Skilled Manual,No,39,Adults (35-64),50,2,1,0-1 Miles
+596,21660,Female,Married,Graduate Degree,Professional,Yes,43,Adults (35-64),60,3,0,2-5 Miles
+597,21693,Female,Single,Graduate Degree,Skilled Manual,No,40,Adults (35-64),60,0,0,0-1 Miles
+598,21695,Male,Married,Graduate Degree,Skilled Manual,Yes,39,Adults (35-64),60,0,0,1-2 Miles
+599,21713,Male,Single,Graduate Degree,Skilled Manual,No,47,Adults (35-64),80,5,0,0-1 Miles
+600,21714,Female,Single,Graduate Degree,Skilled Manual,No,47,Adults (35-64),80,5,0,0-1 Miles
+601,21717,Male,Married,Partial College,Clerical,Yes,47,Adults (35-64),40,2,1,0-1 Miles
+602,21738,Male,Married,Graduate Degree,Clerical,Yes,43,Adults (35-64),20,1,0,0-1 Miles
+603,21741,Female,Married,Partial College,Professional,Yes,50,Adults (35-64),70,3,2,5-10 Miles
+604,21751,Male,Married,Graduate Degree,Management,Yes,63,Adults (35-64),60,3,2,1-2 Miles
+605,21752,Male,Married,Graduate Degree,Management,Yes,64,Adults (35-64),60,3,2,More than 10 Miles
+606,21770,Male,Married,Bachelors,Management,Yes,60,Adults (35-64),60,4,2,More than 10 Miles
+607,21801,Female,Married,Partial College,Professional,Yes,55,Adults (35-64),70,4,1,1-2 Miles
+608,21891,Female,Married,High School,Management,Yes,34,Young Adults (25-34),110,0,3,More than 10 Miles
+609,21940,Male,Married,Graduate Degree,Professional,Yes,47,Adults (35-64),90,5,0,0-1 Miles
+610,21974,Female,Single,Bachelors,Professional,Yes,42,Adults (35-64),70,0,1,5-10 Miles
+611,21980,Female,Single,Bachelors,Professional,Yes,44,Adults (35-64),60,1,1,5-10 Miles
+612,22005,Female,Married,Partial College,Skilled Manual,No,46,Adults (35-64),70,5,3,5-10 Miles
+613,22006,Male,Married,Partial College,Skilled Manual,Yes,46,Adults (35-64),70,5,3,5-10 Miles
+614,22010,Male,Single,High School,Skilled Manual,Yes,31,Young Adults (25-34),40,0,2,5-10 Miles
+615,22014,Male,Single,High School,Skilled Manual,Yes,26,Young Adults (25-34),30,0,2,5-10 Miles
+616,22042,Female,Married,Partial College,Skilled Manual,Yes,34,Young Adults (25-34),70,0,2,5-10 Miles
+617,22046,Female,Single,Bachelors,Management,No,38,Adults (35-64),80,0,1,0-1 Miles
+618,22050,Male,Single,Bachelors,Management,Yes,38,Adults (35-64),90,4,1,1-2 Miles
+619,22088,Female,Married,Bachelors,Management,Yes,45,Adults (35-64),130,1,2,0-1 Miles
+620,22118,Female,Single,Graduate Degree,Management,Yes,53,Adults (35-64),70,3,2,5-10 Miles
+621,22127,Male,Married,Graduate Degree,Management,Yes,67,Seniors (64+),60,3,2,1-2 Miles
+622,22155,Male,Married,Partial High School,Clerical,Yes,58,Adults (35-64),20,2,2,5-10 Miles
+623,22170,Female,Married,Partial College,Clerical,No,55,Adults (35-64),30,3,2,1-2 Miles
+624,22173,Female,Married,High School,Skilled Manual,No,54,Adults (35-64),30,3,2,1-2 Miles
+625,22174,Male,Married,High School,Skilled Manual,Yes,54,Adults (35-64),30,3,2,5-10 Miles
+626,22175,Female,Married,High School,Skilled Manual,Yes,53,Adults (35-64),30,3,2,5-10 Miles
+627,22204,Male,Married,Bachelors,Management,Yes,48,Adults (35-64),110,4,3,2-5 Miles
+628,22211,Male,Married,Partial College,Professional,Yes,32,Young Adults (25-34),60,0,2,5-10 Miles
+629,22219,Female,Married,High School,Professional,Yes,49,Adults (35-64),60,2,2,5-10 Miles
+630,22220,Male,Married,High School,Professional,No,49,Adults (35-64),60,2,2,1-2 Miles
+631,22221,Male,Married,High School,Professional,No,48,Adults (35-64),60,2,2,1-2 Miles
+632,22227,Female,Married,High School,Professional,Yes,50,Adults (35-64),60,2,2,5-10 Miles
+633,22252,Female,Single,Graduate Degree,Professional,Yes,36,Adults (35-64),60,1,0,2-5 Miles
+634,22294,Female,Single,Bachelors,Professional,No,37,Adults (35-64),70,0,1,2-5 Miles
+635,22296,Male,Married,Bachelors,Professional,No,38,Adults (35-64),70,0,1,0-1 Miles
+636,22330,Male,Married,Graduate Degree,Skilled Manual,Yes,32,Young Adults (25-34),50,0,0,1-2 Miles
+637,22381,Male,Married,Graduate Degree,Manual,Yes,44,Adults (35-64),10,1,0,0-1 Miles
+638,22399,Male,Single,Partial College,Manual,Yes,26,Young Adults (25-34),10,0,1,1-2 Miles
+639,22400,Male,Married,Partial College,Manual,No,26,Young Adults (25-34),10,0,1,0-1 Miles
+640,22402,Male,Married,Partial College,Manual,Yes,25,Young Adults (25-34),10,0,1,2-5 Miles
+641,22439,Female,Married,Bachelors,Clerical,Yes,37,Adults (35-64),30,0,0,0-1 Miles
+642,22464,Male,Married,Graduate Degree,Clerical,Yes,37,Adults (35-64),40,0,0,0-1 Miles
+643,22496,Female,Married,Bachelors,Skilled Manual,Yes,42,Adults (35-64),30,1,2,0-1 Miles
+644,22500,Male,Single,Bachelors,Professional,No,40,Adults (35-64),40,0,0,0-1 Miles
+645,22518,Female,Single,Partial College,Clerical,No,27,Young Adults (25-34),30,3,2,0-1 Miles
+646,22527,Female,Single,High School,Manual,No,29,Young Adults (25-34),20,0,1,2-5 Miles
+647,22538,Female,Single,Partial High School,Manual,Yes,33,Young Adults (25-34),10,0,2,1-2 Miles
+648,22610,Male,Married,Bachelors,Clerical,Yes,35,Adults (35-64),30,0,0,0-1 Miles
+649,22633,Female,Single,Graduate Degree,Clerical,Yes,37,Adults (35-64),40,0,0,0-1 Miles
+650,22634,Female,Single,Graduate Degree,Clerical,Yes,38,Adults (35-64),40,0,0,0-1 Miles
+651,22636,Female,Single,Bachelors,Clerical,No,38,Adults (35-64),40,0,0,0-1 Miles
+652,22672,Female,Single,Partial College,Clerical,Yes,43,Adults (35-64),30,2,0,0-1 Miles
+653,22707,Female,Single,Partial College,Clerical,No,30,Young Adults (25-34),30,0,1,2-5 Miles
+654,22719,Male,Single,Bachelors,Management,Yes,40,Adults (35-64),110,3,4,2-5 Miles
+655,22730,Male,Married,Bachelors,Management,Yes,63,Adults (35-64),70,5,2,More than 10 Miles
+656,22743,Female,Married,High School,Professional,Yes,60,Adults (35-64),40,5,2,More than 10 Miles
+657,22821,Female,Married,Partial College,Professional,Yes,52,Adults (35-64),130,3,4,0-1 Miles
+658,22830,Male,Married,Partial College,Management,Yes,56,Adults (35-64),120,4,3,More than 10 Miles
+659,22864,Male,Married,Partial College,Professional,No,49,Adults (35-64),90,2,0,5-10 Miles
+660,22918,Male,Single,Graduate Degree,Management,Yes,50,Adults (35-64),80,5,3,0-1 Miles
+661,22930,Male,Married,Bachelors,Professional,Yes,38,Adults (35-64),90,4,0,1-2 Miles
+662,22931,Male,Married,Graduate Degree,Management,No,78,Seniors (64+),100,5,1,1-2 Miles
+663,22936,Female,Single,Partial College,Skilled Manual,No,45,Adults (35-64),60,1,1,0-1 Miles
+664,22971,Female,Single,High School,Skilled Manual,No,25,Young Adults (25-34),30,0,2,0-1 Miles
+665,22974,Female,Married,Partial College,Clerical,Yes,69,Seniors (64+),30,2,2,5-10 Miles
+666,22976,Male,Single,High School,Skilled Manual,No,28,Young Adults (25-34),40,0,2,0-1 Miles
+667,22983,Female,Single,Partial High School,Clerical,Yes,27,Young Adults (25-34),30,0,2,5-10 Miles
+668,22988,Female,Married,Bachelors,Management,Yes,66,Seniors (64+),40,2,2,5-10 Miles
+669,22994,Female,Married,Bachelors,Management,Yes,34,Young Adults (25-34),80,0,1,1-2 Miles
+670,23027,Male,Single,Bachelors,Management,No,44,Adults (35-64),130,1,4,0-1 Miles
+671,23041,Female,Single,High School,Professional,Yes,50,Adults (35-64),70,4,0,5-10 Miles
+672,23089,Male,Married,Partial College,Skilled Manual,Yes,28,Young Adults (25-34),40,0,1,5-10 Miles
+673,23105,Male,Single,Partial High School,Clerical,No,52,Adults (35-64),40,3,2,5-10 Miles
+674,23144,Male,Married,Bachelors,Skilled Manual,Yes,34,Young Adults (25-34),50,1,0,0-1 Miles
+675,23158,Female,Married,Graduate Degree,Professional,No,35,Adults (35-64),60,1,0,0-1 Miles
+676,23195,Male,Single,Bachelors,Skilled Manual,Yes,41,Adults (35-64),50,3,2,2-5 Miles
+677,23197,Male,Married,Bachelors,Skilled Manual,Yes,40,Adults (35-64),50,3,2,2-5 Miles
+678,23200,Female,Married,Bachelors,Skilled Manual,Yes,41,Adults (35-64),50,3,2,0-1 Miles
+679,23217,Female,Single,Graduate Degree,Professional,Yes,43,Adults (35-64),60,3,0,2-5 Miles
+680,23248,Female,Married,High School,Manual,Yes,53,Adults (35-64),10,2,2,1-2 Miles
+681,23256,Male,Single,High School,Clerical,No,52,Adults (35-64),30,1,1,5-10 Miles
+682,23275,Male,Married,High School,Skilled Manual,Yes,49,Adults (35-64),30,2,2,1-2 Miles
+683,23316,Male,Single,Partial College,Clerical,No,59,Adults (35-64),30,3,2,1-2 Miles
+684,23333,Male,Married,Partial College,Skilled Manual,No,30,Young Adults (25-34),40,0,2,1-2 Miles
+685,23358,Male,Married,High School,Professional,Yes,32,Young Adults (25-34),60,0,2,5-10 Miles
+686,23368,Female,Married,Bachelors,Skilled Manual,Yes,41,Adults (35-64),60,5,3,More than 10 Miles
+687,23376,Male,Married,Bachelors,Professional,Yes,44,Adults (35-64),70,1,1,2-5 Miles
+688,23378,Male,Married,Partial College,Skilled Manual,Yes,44,Adults (35-64),70,1,1,2-5 Miles
+689,23419,Female,Single,Bachelors,Professional,Yes,39,Adults (35-64),70,5,3,More than 10 Miles
+690,23426,Male,Single,Graduate Degree,Management,Yes,40,Adults (35-64),80,5,3,0-1 Miles
+691,23432,Male,Single,Bachelors,Professional,Yes,37,Adults (35-64),70,0,1,5-10 Miles
+692,23449,Male,Married,High School,Professional,Yes,48,Adults (35-64),60,2,2,5-10 Miles
+693,23455,Male,Single,Partial High School,Skilled Manual,No,50,Adults (35-64),80,2,2,1-2 Miles
+694,23459,Male,Married,High School,Professional,Yes,50,Adults (35-64),60,2,2,5-10 Miles
+695,23461,Female,Married,Partial College,Professional,Yes,40,Adults (35-64),90,5,3,2-5 Miles
+696,23479,Male,Single,Partial College,Professional,No,43,Adults (35-64),90,0,2,0-1 Miles
+697,23491,Male,Single,Partial College,Professional,No,45,Adults (35-64),100,0,4,1-2 Miles
+698,23513,Female,Married,Partial College,Professional,Yes,54,Adults (35-64),40,3,2,5-10 Miles
+699,23542,Male,Single,Partial College,Skilled Manual,No,45,Adults (35-64),60,1,1,0-1 Miles
+700,23549,Male,Single,High School,Skilled Manual,Yes,30,Young Adults (25-34),30,0,2,5-10 Miles
+701,23571,Female,Married,Bachelors,Management,Yes,66,Seniors (64+),40,2,2,0-1 Miles
+702,23586,Female,Married,Bachelors,Management,Yes,34,Young Adults (25-34),80,0,1,1-2 Miles
+703,23608,Female,Married,High School,Professional,Yes,51,Adults (35-64),150,3,3,0-1 Miles
+704,23627,Female,Single,Partial College,Management,No,56,Adults (35-64),100,3,4,5-10 Miles
+705,23668,Female,Married,High School,Professional,Yes,59,Adults (35-64),40,4,2,5-10 Miles
+706,23672,Female,Married,Graduate Degree,Management,Yes,67,Seniors (64+),60,3,2,1-2 Miles
+707,23704,Male,Single,High School,Professional,Yes,60,Adults (35-64),40,5,4,More than 10 Miles
+708,23707,Male,Single,Bachelors,Management,Yes,60,Adults (35-64),70,5,3,More than 10 Miles
+709,23712,Female,Single,Bachelors,Management,Yes,59,Adults (35-64),70,2,1,More than 10 Miles
+710,23731,Male,Married,High School,Professional,Yes,54,Adults (35-64),60,2,2,2-5 Miles
+711,23780,Male,Single,Partial College,Clerical,No,36,Adults (35-64),40,2,2,0-1 Miles
+712,23797,Male,Single,Partial High School,Clerical,No,50,Adults (35-64),20,3,2,0-1 Miles
+713,23801,Female,Married,Partial High School,Clerical,Yes,49,Adults (35-64),20,2,2,0-1 Miles
+714,23818,Female,Married,Graduate Degree,Skilled Manual,Yes,33,Young Adults (25-34),50,0,0,1-2 Miles
+715,23882,Female,Single,Graduate Degree,Professional,Yes,37,Adults (35-64),80,3,0,0-1 Miles
+716,23893,Male,Married,Bachelors,Skilled Manual,Yes,41,Adults (35-64),50,3,3,More than 10 Miles
+717,23908,Male,Single,Bachelors,Clerical,No,39,Adults (35-64),30,1,1,0-1 Miles
+718,23915,Male,Married,High School,Manual,Yes,42,Adults (35-64),20,2,2,0-1 Miles
+719,23940,Male,Married,Bachelors,Skilled Manual,Yes,44,Adults (35-64),40,1,1,0-1 Miles
+720,23962,Female,Married,Partial High School,Manual,Yes,32,Young Adults (25-34),10,0,2,1-2 Miles
+721,23963,Male,Married,Partial High School,Manual,No,33,Young Adults (25-34),10,0,2,0-1 Miles
+722,23979,Male,Single,Partial College,Manual,No,50,Adults (35-64),10,2,0,0-1 Miles
+723,23986,Female,Married,Bachelors,Clerical,Yes,66,Seniors (64+),20,1,0,0-1 Miles
+724,23993,Female,Single,Partial College,Manual,No,26,Young Adults (25-34),10,0,1,0-1 Miles
+725,24061,Male,Married,Partial High School,Manual,Yes,40,Adults (35-64),10,4,1,0-1 Miles
+726,24065,Female,Single,High School,Manual,Yes,40,Adults (35-64),20,0,0,0-1 Miles
+727,24093,Female,Single,Graduate Degree,Skilled Manual,No,40,Adults (35-64),80,0,0,0-1 Miles
+728,24107,Male,Married,Partial College,Clerical,Yes,43,Adults (35-64),30,3,1,0-1 Miles
+729,24119,Male,Single,Partial College,Clerical,No,29,Young Adults (25-34),30,0,1,2-5 Miles
+730,24121,Female,Single,Partial College,Clerical,No,29,Young Adults (25-34),30,0,1,0-1 Miles
+731,24140,Male,Single,Graduate Degree,Manual,No,30,Young Adults (25-34),10,0,0,0-1 Miles
+732,24149,Male,Married,Partial College,Manual,Yes,49,Adults (35-64),10,2,0,1-2 Miles
+733,24151,Male,Single,Bachelors,Clerical,No,51,Adults (35-64),20,1,0,0-1 Miles
+734,24174,Male,Married,Bachelors,Clerical,Yes,27,Young Adults (25-34),20,0,0,0-1 Miles
+735,24185,Female,Single,High School,Manual,No,45,Adults (35-64),10,1,1,1-2 Miles
+736,24187,Female,Single,Graduate Degree,Clerical,No,46,Adults (35-64),30,3,0,0-1 Miles
+737,24201,Female,Married,High School,Manual,Yes,37,Adults (35-64),10,2,0,0-1 Miles
+738,24273,Female,Married,Partial High School,Clerical,Yes,55,Adults (35-64),20,2,2,5-10 Miles
+739,24279,Male,Single,Partial College,Skilled Manual,No,52,Adults (35-64),40,2,2,1-2 Miles
+740,24305,Male,Single,Bachelors,Management,No,46,Adults (35-64),100,1,3,0-1 Miles
+741,24322,Female,Married,Bachelors,Skilled Manual,No,42,Adults (35-64),60,4,2,0-1 Miles
+742,24324,Female,Single,Bachelors,Skilled Manual,Yes,41,Adults (35-64),60,4,2,2-5 Miles
+743,24357,Male,Married,Bachelors,Professional,Yes,48,Adults (35-64),80,3,1,2-5 Miles
+744,24369,Male,Married,Graduate Degree,Management,No,39,Adults (35-64),80,5,2,0-1 Miles
+745,24381,Male,Single,Bachelors,Professional,Yes,41,Adults (35-64),70,0,1,5-10 Miles
+746,24397,Male,Single,Bachelors,Management,No,40,Adults (35-64),120,2,4,1-2 Miles
+747,24398,Male,Married,Graduate Degree,Management,Yes,41,Adults (35-64),130,1,4,0-1 Miles
+748,24416,Male,Married,High School,Professional,Yes,45,Adults (35-64),90,4,2,1-2 Miles
+749,24433,Male,Married,High School,Professional,No,52,Adults (35-64),70,3,1,1-2 Miles
+750,24466,Female,Married,Partial College,Skilled Manual,Yes,46,Adults (35-64),60,1,1,5-10 Miles
+751,24485,Male,Single,Bachelors,Management,No,52,Adults (35-64),40,2,1,5-10 Miles
+752,24496,Female,Single,High School,Skilled Manual,No,28,Young Adults (25-34),40,0,2,0-1 Miles
+753,24514,Male,Married,Partial College,Skilled Manual,Yes,30,Young Adults (25-34),40,0,1,5-10 Miles
+754,24584,Male,Single,Bachelors,Professional,No,31,Young Adults (25-34),60,0,3,2-5 Miles
+755,24611,Male,Single,Bachelors,Professional,No,35,Adults (35-64),90,0,4,More than 10 Miles
+756,24637,Male,Married,High School,Professional,Yes,64,Adults (35-64),40,4,2,More than 10 Miles
+757,24643,Female,Single,Bachelors,Management,Yes,63,Adults (35-64),60,4,2,More than 10 Miles
+758,24725,Female,Married,Partial College,Clerical,Yes,31,Young Adults (25-34),40,3,0,1-2 Miles
+759,24738,Female,Married,Partial College,Clerical,Yes,51,Adults (35-64),40,1,1,1-2 Miles
+760,24745,Female,Single,High School,Skilled Manual,No,49,Adults (35-64),30,2,2,0-1 Miles
+761,24801,Male,Single,Graduate Degree,Professional,Yes,35,Adults (35-64),60,1,0,2-5 Miles
+762,24842,Female,Single,High School,Professional,No,51,Adults (35-64),90,3,1,2-5 Miles
+763,24857,Female,Married,High School,Professional,Yes,52,Adults (35-64),130,3,4,0-1 Miles
+764,24871,Female,Single,High School,Management,No,56,Adults (35-64),90,4,3,5-10 Miles
+765,24898,Female,Single,Bachelors,Professional,Yes,32,Young Adults (25-34),80,0,3,More than 10 Miles
+766,24901,Male,Single,Partial College,Management,No,32,Young Adults (25-34),110,0,3,More than 10 Miles
+767,24941,Male,Married,Bachelors,Management,Yes,66,Seniors (64+),60,3,2,More than 10 Miles
+768,24943,Male,Married,Bachelors,Management,Yes,66,Seniors (64+),60,3,2,More than 10 Miles
+769,24955,Male,Single,Partial High School,Skilled Manual,Yes,60,Adults (35-64),30,5,3,More than 10 Miles
+770,24958,Female,Single,High School,Professional,No,60,Adults (35-64),40,5,3,2-5 Miles
+771,24979,Female,Married,Partial College,Professional,Yes,57,Adults (35-64),60,2,2,2-5 Miles
+772,24981,Male,Married,Partial College,Professional,Yes,56,Adults (35-64),60,2,2,More than 10 Miles
+773,25006,Female,Single,Partial College,Skilled Manual,Yes,28,Young Adults (25-34),30,0,1,5-10 Miles
+774,25026,Male,Married,Partial High School,Clerical,Yes,54,Adults (35-64),20,2,3,5-10 Miles
+775,25041,Male,Single,High School,Skilled Manual,Yes,31,Young Adults (25-34),40,0,2,5-10 Miles
+776,25058,Male,Married,Bachelors,Management,Yes,47,Adults (35-64),100,1,3,2-5 Miles
+777,25065,Male,Married,Partial High School,Skilled Manual,Yes,48,Adults (35-64),70,2,2,5-10 Miles
+778,25074,Female,Married,Bachelors,Professional,Yes,42,Adults (35-64),70,4,2,2-5 Miles
+779,25101,Male,Married,Bachelors,Professional,Yes,47,Adults (35-64),60,5,1,2-5 Miles
+780,25148,Male,Married,High School,Professional,No,48,Adults (35-64),60,2,2,1-2 Miles
+781,25184,Male,Single,Partial College,Professional,Yes,45,Adults (35-64),110,1,4,5-10 Miles
+782,25241,Male,Married,Bachelors,Professional,Yes,47,Adults (35-64),90,2,1,5-10 Miles
+783,25261,Male,Married,High School,Skilled Manual,Yes,27,Young Adults (25-34),40,0,2,5-10 Miles
+784,25266,Female,Single,Partial College,Clerical,No,67,Seniors (64+),30,2,2,5-10 Miles
+785,25293,Male,Married,Bachelors,Management,Yes,42,Adults (35-64),80,4,0,1-2 Miles
+786,25303,Male,Single,High School,Manual,Yes,33,Young Adults (25-34),30,0,1,2-5 Miles
+787,25307,Female,Married,Bachelors,Skilled Manual,Yes,32,Young Adults (25-34),40,1,1,1-2 Miles
+788,25313,Male,Single,Partial High School,Manual,No,35,Adults (35-64),10,0,2,1-2 Miles
+789,25323,Male,Married,Partial College,Clerical,Yes,35,Adults (35-64),40,2,1,1-2 Miles
+790,25329,Female,Single,Partial College,Clerical,No,32,Young Adults (25-34),40,3,2,0-1 Miles
+791,25343,Female,Single,Partial High School,Clerical,Yes,50,Adults (35-64),20,3,2,1-2 Miles
+792,25347,Female,Single,Partial High School,Clerical,No,49,Adults (35-64),20,3,2,0-1 Miles
+793,25375,Male,Married,Graduate Degree,Skilled Manual,Yes,34,Young Adults (25-34),50,1,0,1-2 Miles
+794,25394,Male,Married,Graduate Degree,Professional,Yes,34,Young Adults (25-34),60,1,0,2-5 Miles
+795,25405,Male,Married,Bachelors,Skilled Manual,Yes,38,Adults (35-64),70,2,1,2-5 Miles
+796,25419,Male,Single,Bachelors,Skilled Manual,No,38,Adults (35-64),50,2,1,0-1 Miles
+797,25458,Male,Married,High School,Manual,No,40,Adults (35-64),20,1,1,1-2 Miles
+798,25460,Female,Married,High School,Manual,Yes,40,Adults (35-64),20,2,0,0-1 Miles
+799,25502,Female,Married,Bachelors,Skilled Manual,Yes,43,Adults (35-64),40,1,0,0-1 Miles
+800,25512,Male,Single,High School,Manual,No,30,Young Adults (25-34),20,0,1,2-5 Miles
+801,25529,Male,Single,Graduate Degree,Manual,Yes,44,Adults (35-64),10,1,0,0-1 Miles
+802,25553,Male,Married,Bachelors,Clerical,Yes,65,Seniors (64+),30,1,0,0-1 Miles
+803,25555,Female,Married,Partial College,Manual,No,26,Young Adults (25-34),10,0,1,0-1 Miles
+804,25559,Male,Single,Bachelors,Clerical,Yes,25,Young Adults (25-34),20,0,0,0-1 Miles
+805,25597,Male,Single,Bachelors,Clerical,No,36,Adults (35-64),30,0,0,0-1 Miles
+806,25598,Female,Married,Graduate Degree,Clerical,Yes,36,Adults (35-64),40,0,0,0-1 Miles
+807,25605,Female,Single,Partial College,Manual,No,54,Adults (35-64),20,2,1,0-1 Miles
+808,25649,Female,Single,Partial College,Clerical,Yes,42,Adults (35-64),30,3,0,0-1 Miles
+809,25651,Male,Married,Bachelors,Skilled Manual,No,43,Adults (35-64),40,1,0,0-1 Miles
+810,25665,Female,Single,High School,Manual,No,28,Young Adults (25-34),20,0,1,1-2 Miles
+811,25681,Female,Single,Partial College,Clerical,No,31,Young Adults (25-34),30,0,1,2-5 Miles
+812,25693,Female,Single,Graduate Degree,Clerical,Yes,44,Adults (35-64),30,5,0,0-1 Miles
+813,25752,Female,Single,Partial College,Manual,No,53,Adults (35-64),20,2,1,0-1 Miles
+814,25792,Female,Single,Bachelors,Management,Yes,53,Adults (35-64),110,3,4,More than 10 Miles
+815,25872,Female,Single,Bachelors,Management,No,58,Adults (35-64),70,2,1,2-5 Miles
+816,25886,Female,Married,Partial College,Professional,Yes,56,Adults (35-64),60,2,2,2-5 Miles
+817,25898,Female,Married,High School,Professional,Yes,53,Adults (35-64),70,2,2,2-5 Miles
+818,25899,Female,Married,High School,Professional,Yes,53,Adults (35-64),70,2,2,More than 10 Miles
+819,25906,Female,Single,High School,Skilled Manual,No,62,Adults (35-64),10,5,2,1-2 Miles
+820,25908,Female,Married,Partial College,Skilled Manual,No,27,Young Adults (25-34),60,0,1,1-2 Miles
+821,25909,Male,Married,Partial College,Skilled Manual,Yes,27,Young Adults (25-34),60,0,1,5-10 Miles
+822,25918,Female,Single,Partial College,Clerical,No,60,Adults (35-64),30,2,2,5-10 Miles
+823,25923,Male,Single,Partial High School,Clerical,Yes,58,Adults (35-64),10,2,2,5-10 Miles
+824,25940,Male,Single,Partial High School,Clerical,Yes,55,Adults (35-64),20,2,2,5-10 Miles
+825,25943,Female,Single,Partial College,Skilled Manual,No,27,Young Adults (25-34),70,0,2,0-1 Miles
+826,25954,Male,Married,Partial College,Skilled Manual,No,31,Young Adults (25-34),60,0,2,1-2 Miles
+827,25970,Female,Single,Bachelors,Skilled Manual,No,41,Adults (35-64),60,4,2,0-1 Miles
+828,25983,Male,Married,Bachelors,Professional,No,43,Adults (35-64),70,0,1,0-1 Miles
+829,26012,Male,Married,Partial College,Skilled Manual,Yes,48,Adults (35-64),80,1,1,2-5 Miles
+830,26032,Female,Married,Bachelors,Professional,Yes,41,Adults (35-64),70,5,4,More than 10 Miles
+831,26065,Female,Single,Bachelors,Management,No,42,Adults (35-64),110,3,4,1-2 Miles
+832,26139,Male,Single,Partial College,Skilled Manual,Yes,45,Adults (35-64),60,1,1,5-10 Miles
+833,26150,Female,Single,Bachelors,Professional,No,41,Adults (35-64),70,0,1,0-1 Miles
+834,26154,Male,Married,Partial College,Skilled Manual,Yes,43,Adults (35-64),60,1,1,5-10 Miles
+835,26167,Female,Single,Bachelors,Management,No,53,Adults (35-64),40,2,1,5-10 Miles
+836,26219,Female,Married,Bachelors,Skilled Manual,Yes,33,Young Adults (25-34),40,1,1,1-2 Miles
+837,26236,Female,Married,Partial College,Clerical,Yes,31,Young Adults (25-34),40,3,1,0-1 Miles
+838,26238,Female,Single,Partial College,Clerical,Yes,31,Young Adults (25-34),40,3,1,1-2 Miles
+839,26248,Male,Married,Partial High School,Clerical,No,52,Adults (35-64),20,3,2,0-1 Miles
+840,26270,Female,Single,Partial High School,Clerical,Yes,49,Adults (35-64),20,2,2,1-2 Miles
+841,26298,Female,Married,Bachelors,Skilled Manual,Yes,34,Young Adults (25-34),50,1,0,2-5 Miles
+842,26305,Female,Single,Bachelors,Skilled Manual,No,36,Adults (35-64),60,2,0,0-1 Miles
+843,26327,Male,Married,Graduate Degree,Professional,Yes,36,Adults (35-64),70,4,0,2-5 Miles
+844,26341,Female,Married,Graduate Degree,Professional,Yes,37,Adults (35-64),70,5,2,0-1 Miles
+845,26354,Male,Single,Graduate Degree,Clerical,No,38,Adults (35-64),40,0,0,0-1 Miles
+846,26385,Male,Single,High School,Professional,No,50,Adults (35-64),120,3,4,5-10 Miles
+847,26412,Female,Married,High School,Management,No,56,Adults (35-64),80,5,3,5-10 Miles
+848,26415,Female,Married,Partial High School,Skilled Manual,Yes,58,Adults (35-64),90,4,4,More than 10 Miles
+849,26452,Male,Single,Graduate Degree,Management,Yes,69,Seniors (64+),50,3,2,More than 10 Miles
+850,26490,Male,Single,Bachelors,Management,No,59,Adults (35-64),70,2,1,2-5 Miles
+851,26495,Female,Single,High School,Professional,Yes,57,Adults (35-64),40,2,2,More than 10 Miles
+852,26547,Female,Single,Partial College,Clerical,No,60,Adults (35-64),30,2,2,5-10 Miles
+853,26575,Female,Single,High School,Skilled Manual,No,31,Young Adults (25-34),40,0,2,1-2 Miles
+854,26576,Female,Married,Partial College,Skilled Manual,Yes,31,Young Adults (25-34),60,0,2,5-10 Miles
+855,26582,Male,Married,Partial College,Skilled Manual,Yes,33,Young Adults (25-34),60,0,2,5-10 Miles
+856,26597,Female,Single,Bachelors,Skilled Manual,No,42,Adults (35-64),60,4,2,0-1 Miles
+857,26625,Female,Single,Graduate Degree,Professional,Yes,38,Adults (35-64),60,0,1,2-5 Miles
+858,26651,Male,Single,Graduate Degree,Management,Yes,36,Adults (35-64),80,4,0,0-1 Miles
+859,26654,Female,Married,Graduate Degree,Management,Yes,37,Adults (35-64),90,1,0,0-1 Miles
+860,26663,Female,Single,Bachelors,Professional,No,39,Adults (35-64),60,2,1,0-1 Miles
+861,26678,Female,Single,Partial High School,Skilled Manual,Yes,49,Adults (35-64),80,2,2,5-10 Miles
+862,26693,Male,Married,Partial College,Professional,Yes,49,Adults (35-64),70,3,1,5-10 Miles
+863,26728,Male,Single,Graduate Degree,Management,No,53,Adults (35-64),70,3,2,1-2 Miles
+864,26757,Male,Single,Bachelors,Professional,Yes,47,Adults (35-64),90,1,1,2-5 Miles
+865,26765,Female,Single,Partial College,Skilled Manual,Yes,45,Adults (35-64),70,5,2,5-10 Miles
+866,26778,Female,Single,High School,Skilled Manual,Yes,31,Young Adults (25-34),40,0,2,5-10 Miles
+867,26796,Male,Single,Bachelors,Management,Yes,65,Seniors (64+),40,2,2,5-10 Miles
+868,26818,Male,Single,High School,Manual,Yes,39,Adults (35-64),10,3,1,0-1 Miles
+869,26829,Female,Married,Bachelors,Clerical,Yes,38,Adults (35-64),40,0,0,0-1 Miles
+870,26849,Male,Married,Partial High School,Manual,Yes,43,Adults (35-64),10,3,2,0-1 Miles
+871,26852,Female,Married,High School,Manual,Yes,43,Adults (35-64),20,3,2,0-1 Miles
+872,26863,Male,Single,High School,Manual,No,28,Young Adults (25-34),20,0,1,2-5 Miles
+873,26879,Female,Single,High School,Manual,No,30,Young Adults (25-34),20,0,1,2-5 Miles
+874,26886,Female,Single,Partial College,Clerical,No,29,Young Adults (25-34),30,0,1,0-1 Miles
+875,26928,Male,Single,Bachelors,Clerical,Yes,62,Adults (35-64),30,1,0,0-1 Miles
+876,26941,Male,Married,Bachelors,Clerical,Yes,47,Adults (35-64),30,0,0,0-1 Miles
+877,26944,Male,Single,High School,Manual,Yes,36,Adults (35-64),90,2,0,0-1 Miles
+878,26956,Female,Single,Partial College,Manual,No,36,Adults (35-64),20,0,1,2-5 Miles
+879,26984,Male,Married,Bachelors,Skilled Manual,Yes,32,Young Adults (25-34),40,1,1,0-1 Miles
+880,27040,Male,Married,Partial High School,Clerical,Yes,49,Adults (35-64),20,2,2,1-2 Miles
+881,27074,Female,Married,Graduate Degree,Skilled Manual,Yes,35,Adults (35-64),70,1,0,0-1 Miles
+882,27090,Female,Married,Graduate Degree,Professional,Yes,37,Adults (35-64),60,1,0,2-5 Miles
+883,27165,Male,Single,Partial High School,Manual,No,34,Young Adults (25-34),20,0,2,0-1 Miles
+884,27169,Male,Single,High School,Manual,Yes,34,Young Adults (25-34),30,0,1,2-5 Miles
+885,27183,Male,Single,Partial College,Clerical,Yes,35,Adults (35-64),40,2,1,1-2 Miles
+886,27184,Male,Single,Partial College,Clerical,No,34,Young Adults (25-34),40,2,1,0-1 Miles
+887,27190,Female,Married,Partial College,Clerical,Yes,32,Young Adults (25-34),40,3,1,1-2 Miles
+888,27198,Female,Single,Graduate Degree,Skilled Manual,No,40,Adults (35-64),80,0,0,0-1 Miles
+889,27218,Female,Married,Partial High School,Clerical,No,48,Adults (35-64),20,2,0,0-1 Miles
+890,27261,Male,Married,Bachelors,Skilled Manual,No,36,Adults (35-64),40,1,1,0-1 Miles
+891,27273,Male,Single,Graduate Degree,Professional,No,35,Adults (35-64),70,3,0,0-1 Miles
+892,27279,Female,Single,Bachelors,Skilled Manual,Yes,38,Adults (35-64),70,2,0,2-5 Miles
+893,27304,Female,Single,Partial College,Professional,No,48,Adults (35-64),110,2,3,5-10 Miles
+894,27388,Male,Married,Bachelors,Management,No,66,Seniors (64+),60,3,2,1-2 Miles
+895,27393,Female,Married,Bachelors,Management,Yes,63,Adults (35-64),50,4,2,More than 10 Miles
+896,27434,Male,Single,Partial College,Professional,Yes,56,Adults (35-64),70,4,1,More than 10 Miles
+897,27441,Male,Married,High School,Professional,No,53,Adults (35-64),60,3,2,2-5 Miles
+898,27494,Female,Single,Partial College,Skilled Manual,No,53,Adults (35-64),40,2,2,1-2 Miles
+899,27505,Female,Single,High School,Skilled Manual,Yes,30,Young Adults (25-34),40,0,2,5-10 Miles
+900,27540,Female,Single,Bachelors,Professional,No,37,Adults (35-64),70,0,1,0-1 Miles
+901,27582,Female,Single,Bachelors,Professional,No,36,Adults (35-64),90,2,0,0-1 Miles
+902,27585,Female,Married,Bachelors,Professional,No,36,Adults (35-64),90,2,0,0-1 Miles
+903,27637,Female,Single,Partial College,Professional,No,44,Adults (35-64),100,1,3,1-2 Miles
+904,27638,Male,Single,Partial College,Professional,No,44,Adults (35-64),100,1,3,1-2 Miles
+905,27643,Male,Single,Partial College,Professional,Yes,44,Adults (35-64),70,5,3,2-5 Miles
+906,27650,Male,Married,High School,Professional,Yes,51,Adults (35-64),70,4,0,5-10 Miles
+907,27660,Male,Married,Graduate Degree,Management,Yes,70,Seniors (64+),80,4,2,5-10 Miles
+908,27673,Female,Single,Graduate Degree,Management,Yes,53,Adults (35-64),60,3,2,5-10 Miles
+909,27696,Male,Married,Bachelors,Professional,Yes,43,Adults (35-64),60,1,1,5-10 Miles
+910,27731,Male,Married,High School,Skilled Manual,Yes,27,Young Adults (25-34),40,0,2,5-10 Miles
+911,27740,Female,Married,High School,Skilled Manual,Yes,27,Young Adults (25-34),40,0,2,5-10 Miles
+912,27745,Male,Single,Bachelors,Management,Yes,63,Adults (35-64),40,2,2,5-10 Miles
+913,27753,Male,Married,High School,Skilled Manual,No,30,Young Adults (25-34),40,0,2,1-2 Miles
+914,27756,Female,Single,Bachelors,Skilled Manual,No,40,Adults (35-64),50,3,1,0-1 Miles
+915,27760,Female,Single,Graduate Degree,Clerical,No,37,Adults (35-64),40,0,0,0-1 Miles
+916,27771,Male,Single,Bachelors,Clerical,Yes,39,Adults (35-64),30,1,1,1-2 Miles
+917,27775,Female,Single,Bachelors,Clerical,No,38,Adults (35-64),40,0,0,0-1 Miles
+918,27803,Female,Single,Partial College,Clerical,No,43,Adults (35-64),30,2,0,0-1 Miles
+919,27814,Female,Single,Partial College,Clerical,No,26,Young Adults (25-34),30,3,1,0-1 Miles
+920,27824,Female,Single,Partial College,Clerical,Yes,28,Young Adults (25-34),30,3,2,0-1 Miles
+921,27832,Female,Single,Partial College,Clerical,No,30,Young Adults (25-34),30,0,1,2-5 Miles
+922,27835,Male,Married,Partial High School,Manual,Yes,32,Young Adults (25-34),20,0,2,0-1 Miles
+923,27878,Male,Single,Partial College,Manual,No,28,Young Adults (25-34),20,0,0,0-1 Miles
+924,27941,Female,Married,Partial College,Professional,Yes,53,Adults (35-64),80,4,2,2-5 Miles
+925,27951,Male,Single,Partial College,Professional,No,54,Adults (35-64),80,4,2,2-5 Miles
+926,27969,Male,Married,Bachelors,Professional,Yes,29,Young Adults (25-34),80,0,2,More than 10 Miles
+927,27974,Male,Single,High School,Management,Yes,33,Young Adults (25-34),160,2,4,0-1 Miles
+928,27994,Female,Married,High School,Professional,Yes,69,Seniors (64+),40,4,2,5-10 Miles
+929,28004,Female,Married,Bachelors,Management,Yes,66,Seniors (64+),60,3,2,More than 10 Miles
+930,28026,Female,Married,High School,Professional,No,59,Adults (35-64),40,2,2,2-5 Miles
+931,28031,Female,Single,Bachelors,Management,No,59,Adults (35-64),70,2,1,2-5 Miles
+932,28043,Female,Married,Bachelors,Management,Yes,56,Adults (35-64),60,2,0,More than 10 Miles
+933,28052,Male,Married,High School,Professional,Yes,55,Adults (35-64),60,2,2,More than 10 Miles
+934,28056,Male,Married,Partial High School,Skilled Manual,Yes,53,Adults (35-64),70,2,2,More than 10 Miles
+935,28066,Male,Married,Graduate Degree,Professional,Yes,37,Adults (35-64),80,2,0,0-1 Miles
+936,28068,Female,Single,Graduate Degree,Professional,No,36,Adults (35-64),80,3,0,0-1 Miles
+937,28087,Female,Single,Partial College,Skilled Manual,No,27,Young Adults (25-34),40,0,1,1-2 Miles
+938,28090,Male,Married,Partial College,Skilled Manual,Yes,27,Young Adults (25-34),40,0,1,5-10 Miles
+939,28102,Male,Married,High School,Skilled Manual,Yes,58,Adults (35-64),20,4,2,5-10 Miles
+940,28192,Female,Married,Graduate Degree,Professional,Yes,46,Adults (35-64),70,5,3,More than 10 Miles
+941,28207,Male,Married,Graduate Degree,Management,Yes,36,Adults (35-64),80,4,1,0-1 Miles
+942,28228,Female,Single,Partial High School,Skilled Manual,No,50,Adults (35-64),80,2,2,1-2 Miles
+943,28269,Female,Single,Bachelors,Management,No,45,Adults (35-64),130,1,1,2-5 Miles
+944,28278,Male,Married,Graduate Degree,Management,Yes,71,Seniors (64+),50,2,2,5-10 Miles
+945,28319,Female,Single,Partial College,Skilled Manual,No,46,Adults (35-64),60,1,1,0-1 Miles
+946,28323,Male,Single,Bachelors,Professional,No,43,Adults (35-64),70,0,2,5-10 Miles
+947,28379,Male,Married,Bachelors,Skilled Manual,Yes,40,Adults (35-64),30,1,2,0-1 Miles
+948,28380,Female,Single,Partial High School,Manual,No,41,Adults (35-64),10,5,2,0-1 Miles
+949,28395,Male,Single,Bachelors,Professional,No,39,Adults (35-64),40,0,0,0-1 Miles
+950,28412,Male,Single,High School,Manual,No,29,Young Adults (25-34),20,0,1,2-5 Miles
+951,28436,Male,Single,Partial College,Clerical,No,30,Young Adults (25-34),30,0,1,0-1 Miles
+952,28468,Female,Married,Partial College,Manual,Yes,51,Adults (35-64),10,2,0,1-2 Miles
+953,28488,Male,Single,Partial College,Manual,Yes,28,Young Adults (25-34),20,0,0,0-1 Miles
+954,28521,Male,Single,Graduate Degree,Clerical,No,36,Adults (35-64),40,0,0,0-1 Miles
+955,28564,Female,Single,Partial College,Clerical,Yes,33,Young Adults (25-34),40,2,0,1-2 Miles
+956,28580,Female,Married,Graduate Degree,Skilled Manual,Yes,40,Adults (35-64),80,0,0,1-2 Miles
+957,28609,Male,Married,High School,Skilled Manual,No,49,Adults (35-64),30,2,2,0-1 Miles
+958,28625,Male,Single,Partial College,Clerical,No,47,Adults (35-64),40,2,1,1-2 Miles
+959,28657,Male,Single,Bachelors,Skilled Manual,Yes,36,Adults (35-64),60,2,0,2-5 Miles
+960,28667,Male,Single,Bachelors,Skilled Manual,No,37,Adults (35-64),70,2,1,0-1 Miles
+961,28672,Male,Single,Graduate Degree,Professional,Yes,35,Adults (35-64),70,4,0,2-5 Miles
+962,28683,Female,Single,High School,Manual,No,35,Adults (35-64),10,1,1,5-10 Miles
+963,28729,Female,Single,Partial High School,Manual,Yes,26,Young Adults (25-34),20,0,2,1-2 Miles
+964,28758,Male,Married,Partial College,Clerical,Yes,35,Adults (35-64),40,2,1,1-2 Miles
+965,28799,Female,Single,Partial College,Clerical,No,47,Adults (35-64),40,2,1,1-2 Miles
+966,28815,Female,Married,Graduate Degree,Skilled Manual,Yes,35,Adults (35-64),50,1,0,0-1 Miles
+967,28858,Male,Single,Bachelors,Skilled Manual,Yes,40,Adults (35-64),80,3,0,2-5 Miles
+968,28906,Male,Married,High School,Professional,Yes,54,Adults (35-64),80,4,2,More than 10 Miles
+969,28915,Male,Single,High School,Management,Yes,57,Adults (35-64),80,5,3,More than 10 Miles
+970,28918,Female,Married,High School,Management,No,58,Adults (35-64),130,4,4,More than 10 Miles
+971,28957,Female,Single,Partial High School,Professional,Yes,34,Young Adults (25-34),120,0,4,More than 10 Miles
+972,28972,Female,Single,Graduate Degree,Management,Yes,66,Seniors (64+),60,3,2,More than 10 Miles
+973,28997,Male,Single,High School,Professional,No,58,Adults (35-64),40,2,1,2-5 Miles
+974,29030,Male,Married,Partial High School,Skilled Manual,Yes,54,Adults (35-64),70,2,2,More than 10 Miles
+975,29037,Male,Married,Graduate Degree,Professional,No,39,Adults (35-64),60,0,0,0-1 Miles
+976,29048,Male,Single,Bachelors,Management,No,37,Adults (35-64),110,2,3,0-1 Miles
+977,29052,Male,Single,Partial College,Skilled Manual,Yes,27,Young Adults (25-34),40,0,1,5-10 Miles
+978,29094,Male,Married,High School,Skilled Manual,Yes,54,Adults (35-64),30,3,2,5-10 Miles
+979,29097,Female,Single,Partial College,Skilled Manual,Yes,52,Adults (35-64),40,2,2,5-10 Miles
+980,29106,Male,Single,High School,Skilled Manual,No,31,Young Adults (25-34),40,0,2,1-2 Miles
+981,29112,Male,Single,Partial College,Professional,No,30,Young Adults (25-34),60,0,2,1-2 Miles
+982,29117,Male,Single,Bachelors,Management,No,48,Adults (35-64),100,1,3,0-1 Miles
+983,29120,Female,Single,Bachelors,Management,Yes,48,Adults (35-64),100,1,4,2-5 Miles
+984,29132,Female,Single,Bachelors,Professional,Yes,42,Adults (35-64),40,0,1,2-5 Miles
+985,29133,Female,Single,Bachelors,Skilled Manual,No,42,Adults (35-64),60,4,2,0-1 Miles
+986,29134,Male,Married,Bachelors,Skilled Manual,No,42,Adults (35-64),60,4,3,More than 10 Miles
+987,29143,Female,Single,Bachelors,Professional,No,44,Adults (35-64),60,1,1,0-1 Miles
+988,29181,Female,Single,Bachelors,Professional,No,38,Adults (35-64),60,2,1,0-1 Miles
+989,29191,Female,Single,Graduate Degree,Management,No,36,Adults (35-64),130,1,1,0-1 Miles
+990,29231,Male,Single,Partial College,Professional,No,43,Adults (35-64),80,4,2,0-1 Miles
+991,29237,Female,Single,Partial College,Professional,Yes,43,Adults (35-64),120,4,3,5-10 Miles
+992,29243,Male,Single,Bachelors,Management,Yes,43,Adults (35-64),110,1,1,5-10 Miles
+993,29255,Male,Single,Partial College,Professional,No,51,Adults (35-64),80,3,1,1-2 Miles
+994,29298,Female,Single,Partial College,Skilled Manual,Yes,46,Adults (35-64),60,1,1,5-10 Miles
+995,29301,Male,Married,Bachelors,Professional,Yes,40,Adults (35-64),80,5,4,1-2 Miles
+996,29337,Male,Single,Partial College,Clerical,Yes,68,Seniors (64+),30,2,2,5-10 Miles
+997,29355,Female,Married,Graduate Degree,Clerical,Yes,37,Adults (35-64),40,0,0,0-1 Miles
+998,29380,Female,Married,High School,Manual,Yes,41,Adults (35-64),20,3,0,0-1 Miles
+999,29424,Male,Married,Partial High School,Manual,Yes,32,Young Adults (25-34),10,0,2,0-1 Miles
+1000,29447,Female,Single,Bachelors,Clerical,No,68,Seniors (64+),10,2,1,2-5 Miles

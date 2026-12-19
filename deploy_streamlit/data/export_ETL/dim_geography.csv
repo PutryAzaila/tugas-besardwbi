@@ -1,0 +1,60 @@
+geography_key,region,country,state
+1,Europe,France,All States
+2,Europe,France,Charente-Maritime
+3,Europe,France,Essonne
+4,Europe,France,Garonne (Haute)
+5,Europe,France,Hauts de Seine
+6,Europe,France,Loir et Cher
+7,Europe,France,Loiret
+8,Europe,France,Moselle
+9,Europe,France,Nord
+10,Europe,France,Pas de Calais
+11,Europe,France,Seine (Paris)
+12,Europe,France,Seine Saint Denis
+13,Europe,France,Seine et Marne
+14,Europe,France,Somme
+15,Europe,France,Val d'Oise
+16,Europe,France,Val de Marne
+17,Europe,France,Yveline
+18,Europe,Germany,All States
+19,Europe,Germany,Bayern
+20,Europe,Germany,Brandenburg
+21,Europe,Germany,Hamburg
+22,Europe,Germany,Hessen
+23,Europe,Germany,Nordrhein-Westfalen
+24,Europe,Germany,Saarland
+25,Europe,United Kingdom,All States
+26,Europe,United Kingdom,England
+27,North America,Canada,Alberta
+28,North America,Canada,All States
+29,North America,Canada,British Columbia
+30,North America,Canada,Ontario
+31,North America,United States,Alabama
+32,North America,United States,All States
+33,North America,United States,Arizona
+34,North America,United States,California
+35,North America,United States,Florida
+36,North America,United States,Georgia
+37,North America,United States,Illinois
+38,North America,United States,Kentucky
+39,North America,United States,Massachusetts
+40,North America,United States,Minnesota
+41,North America,United States,Mississippi
+42,North America,United States,Missouri
+43,North America,United States,Montana
+44,North America,United States,New York
+45,North America,United States,North Carolina
+46,North America,United States,Ohio
+47,North America,United States,Oregon
+48,North America,United States,South Carolina
+49,North America,United States,Texas
+50,North America,United States,Utah
+51,North America,United States,Virginia
+52,North America,United States,Washington
+53,North America,United States,Wyoming
+54,Pacific,Australia,All States
+55,Pacific,Australia,New South Wales
+56,Pacific,Australia,Queensland
+57,Pacific,Australia,South Australia
+58,Pacific,Australia,Tasmania
+59,Pacific,Australia,Victoria

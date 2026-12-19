@@ -1,0 +1,38 @@
+{
+  "model": "03 Logistic Regression (best_model_bike_retail.joblib, sklearn 1.6.1)",
+  "split_rule": "train_test_split(test_size=0.2, random_state=42, stratify=purchased_bike), urutan benchmark_key",
+  "key_unique": true,
+  "reported_03": {
+    "accuracy": 0.655,
+    "roc_auc": 0.7385
+  },
+  "joblib_sha256": "72f4069cb76cd82df2f54ff4c2021a10611c9a807a1ebdf74f2358997684610f",
+  "sklearn_pickle_version": "1.6.1",
+  "test_accuracy_reproduced": 0.655,
+  "test_auc_reproduced": 0.7384815705128205,
+  "split_verified": true,
+  "n_train": 800,
+  "n_test": 200,
+  "test_n": 200,
+  "test_accuracy": 0.655,
+  "test_roc_auc": 0.7384815705128205,
+  "test_precision": 0.6483516483516484,
+  "test_recall": 0.6145833333333334,
+  "test_f1": 0.6310160427807486,
+  "test_brier": 0.20987659403562028,
+  "test_confusion_tn_fp_fn_tp": [
+    72,
+    32,
+    37,
+    59
+  ],
+  "test_base_rate": 0.48,
+  "test_majority_baseline": 0.52,
+  "train_accuracy": 0.64625,
+  "train_roc_auc": 0.7072132686590518,
+  "lift_top20_bootstrap_ci95": [
+    1.519564075630252,
+    2.0589833759590785
+  ],
+  "catatan_penting": "Metrik latih ditampilkan hanya untuk memeriksa overfit; JANGAN dipakai menilai kemampuan prediktif."
+}
